@@ -22,7 +22,8 @@ Draft posts adapted for each forum, pre-filled with the live Steam Workshop URL 
 > [Release] Gupta Empire (395 CE) for Total War: Attila: independent subculture, Nagara Shikhara battle cities, 21-unit roster, and 48-tech tree
 
 **Top-Level Comment:**
-> Steam Workshop: `https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`
+> **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036  
+> **Source & Historical Notes (GitHub):** https://github.com/aakamishra/attila-gupta-empire
 >
 > I have finished v1.0 of a playable Gupta Empire overhaul for *Total War: Attila* (no DLC required).
 >
@@ -34,7 +35,7 @@ Draft posts adapted for each forum, pre-filled with the live Steam Workshop URL 
 > - **Roster (21 units):** Fourteen land units (bamboo longbowmen, Gujarat Shield Bearers, Kunta Heavy Spearmen, Khandadhara, Nistrimsha Skirmishers, Chhurika Infiltrators, Ashvarohi lancers, Sikhardhara incendiary grenadiers, Indian War Elephants, Vira Champions) plus seven Nau-Bala Indian Ocean vessels, all with full-height cards and settlement garrisons.
 > - **Religion, Trade, and Technologies:** Custom Hinduism religion with branching Tier-3 temples (Vishnu, Shiva, Vihara), four provincial edicts, seventy localized civic buildings, a Harmosia monsoon trade route vulnerable to naval blockade, epigraphic court offices, and a 48-node technology tree.
 >
-> Requires a new Grand Campaign and is incompatible with other `startpos.esf` or `tile_map.tiles` overhauls. Full primary-source notes are in the Workshop thread; feedback and bug reports are welcome.
+> Requires a new Grand Campaign and is incompatible with other `startpos.esf` or `tile_map.tiles` overhauls. Full primary-source and epigraphic notes are in `HISTORICAL_NOTES.md` on GitHub; feedback and bug reports are welcome.
 
 ---
 

@@ -143,4 +143,6 @@ Building from source requires a local Windows installation of *Total War: Attila
 
 **Methodological note:** This modification represents fourth-century Gupta military, architectural, and commercial institutions strictly for historical strategy gameplay; depiction of late antique empires does not endorse the social hierarchies or inequalities of the period.
 
+**AI disclosure:** Parts of the codebase, table-generation tooling, and build scripts in this repository were authored with Google Antigravity (AGY), and custom 2D artwork (unit cards, character portraits, building and religion icons, heraldry, event illustrations, and the Workshop thumbnail) was created using Gemini Imagen.
+
 Bug reports, historical corrections, and localization contributions may be submitted via GitHub Issues or Pull Requests.
