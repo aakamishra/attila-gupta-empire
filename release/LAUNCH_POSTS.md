@@ -1,6 +1,6 @@
 # Gupta Empire (395 CE): Community Release Notes
 
-Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the published Workshop link before posting. Curated upload-ready images for Steam Workshop and community galleries are stored in `release/screenshots/` (`01_` through `16_`).
+Draft posts adapted for each forum, pre-filled with the live Steam Workshop URL (`https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`). Curated upload-ready images for Steam Workshop and community galleries are stored in `release/screenshots/` (`01_` through `16_`).
 
 ---
 
@@ -22,7 +22,7 @@ Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the publ
 > [Release] Gupta Empire (395 CE) for Total War: Attila: independent subculture, Nagara Shikhara battle cities, 21-unit roster, and 48-tech tree
 
 **Top-Level Comment:**
-> Steam Workshop: `<STEAM_WORKSHOP_URL>`
+> Steam Workshop: `https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`
 >
 > I have finished v1.0 of a playable Gupta Empire overhaul for *Total War: Attila* (no DLC required).
 >
@@ -61,7 +61,7 @@ Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the publ
 > - **Architecture:** Battle cities draw on early Nagara brick and sandstone masonry (Deogarh Dashavatara, Bhitargaon, Mathura), with a central Nagara Shikhara sanctum and Vaishnava/Garuda statuary reflecting Chandragupta II's title *Paramabhagavata*.
 > - **Equipment and Economy:** Straight *khanda* broadswords and six-foot bamboo longbows follow Gupta gold *Suvarna Dinara* issues and Ajanta Cave 17 murals; *nistrimsha* and *chhurika* blades, *atavika* levies, and *sikhardhara* incendiary pots come from Kautilya's *Arthashastra* and Kamandaka's *Nitisara*; civic institutions and taxation reflect Faxian's 399-412 CE travelogue and the Junagadh inscription.
 >
-> Workshop page (no DLC required): `<STEAM_WORKSHOP_URL>`. Any historiographical corrections or primary-source suggestions for a follow-up patch would be appreciated.
+> Workshop page (no DLC required): `https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`. Any historiographical corrections or primary-source suggestions for a follow-up patch would be appreciated.
 
 ---
 
@@ -69,7 +69,7 @@ Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the publ
 
 > **[Release] Gupta Empire (395 CE): Western Frontier Expedition (Total War: Attila)**
 >
-> Steam Workshop: `<STEAM_WORKSHOP_URL>`  
+> Steam Workshop: `https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`  
 > Pack size: ~676 MB (`gupta_mod.pack`), no DLC required.
 >
 > **Technical Summary:**
@@ -85,7 +85,7 @@ Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the publ
 ```bbcode
 [B][SIZE=4][Release] Gupta Empire (395 CE): Western Frontier Expedition (Total War: Attila)[/SIZE][/B]
 
-[B]Steam Workshop:[/B] [URL="<STEAM_WORKSHOP_URL>"]Gupta Empire (395 CE): Western Frontier Expedition[/URL]
+[B]Steam Workshop:[/B] [URL="https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036"]Gupta Empire (395 CE): Western Frontier Expedition[/URL]
 [B]Pack Size:[/B] ~676 MB (gupta_mod.pack) | [B]DLC Required:[/B] None
 
 [B]Technical Summary[/B]
@@ -110,7 +110,7 @@ Draft posts adapted for each forum. Replace `<STEAM_WORKSHOP_URL>` with the publ
 >
 > It runs on an independent subculture (`att_sub_cult_eastern_gupta`) rather than replacing the Sassanids, with twelve red-sandstone Nagara Shikhara battle cities and ports (six selectable in Custom Battle, including Pura and Harmosia), twenty-one land and naval units (bamboo longbowmen, war elephants, *khanda* infantry, Indian Ocean ships), a 48-tech Sanskrit tree, and a Grand Campaign starting in Makran with no DLC required.
 >
-> Workshop link: `<STEAM_WORKSHOP_URL>`  
+> Workshop link: `https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036`  
 > Attached several DX11 campaign, elephant, and siege defense screenshots (`release/screenshots/01_` through `06_`). Thanks for your time either way.
 >
 > Best,  

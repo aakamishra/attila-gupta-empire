@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036"><strong>Subscribe on Steam Workshop</strong></a> &nbsp;|&nbsp;
   <a href="HISTORICAL_NOTES.md"><strong>Read the Historical and Epigraphic Notes (HISTORICAL_NOTES.md)</strong></a>
 </p>
 
@@ -96,7 +97,7 @@ Full primary-source citations and methodological notes are documented in [HISTOR
 
 ## Installation and Compatibility
 
-To play the compiled modification, subscribe on the Steam Workshop or place `gupta_mod.pack` inside `Total War Attila\data\`, enable it in the Mod Manager, and start a new Grand Campaign as Gupta Empire (or select any of the six Gupta maps in Custom Battle).
+To play the compiled modification, subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036) (Workshop ID `3846996036`) or place `gupta_mod.pack` inside `Total War Attila\data\`, enable it in the Mod Manager, and start a new Grand Campaign as Gupta Empire (or select any of the six Gupta maps in Custom Battle).
 
 | Parameter | Details |
 | :--- | :--- |
