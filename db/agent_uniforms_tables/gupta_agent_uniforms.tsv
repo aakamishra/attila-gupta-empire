@@ -1,0 +1,24 @@
+filename	uniform_name	battle_filename	campaign_porthole_filename	audio_armour_type	audio_weapon_type	audio_shield_type	campaign_politician_filename
+#agent_uniforms_tables;6;db/agent_uniforms_tables/gupta_agent_uniforms							
+gupta_gen_fl	gupta_gen_fl	gupta_gen_fl	gupta_gen_fl	metal	sword	metal	gupta_gen_fl
+gupta_gen_01	gupta_gen_01	gupta_gen_01	gupta_gen_01	chainmail	sword	wood	gupta_gen_01_pol
+gupta_gen_01_pol	gupta_gen_01_pol	gupta_gen_01_pol	gupta_gen_01_pol	cloth	sword	wood	gupta_gen_01_pol
+gupta_gen_02	gupta_gen_02	gupta_gen_02	gupta_gen_02	chainmail	sword	wood	gupta_gen_02_pol
+gupta_gen_02_pol	gupta_gen_02_pol	gupta_gen_02_pol	gupta_gen_02_pol	cloth	sword	wood	gupta_gen_02_pol
+gupta_gen_03	gupta_gen_03	gupta_gen_03	gupta_gen_03	chainmail	sword	wood	gupta_gen_03_pol
+gupta_gen_03_pol	gupta_gen_03_pol	gupta_gen_03_pol	gupta_gen_03_pol	cloth	sword	wood	gupta_gen_03_pol
+gupta_gen_04	gupta_gen_04	gupta_gen_04	gupta_gen_04	chainmail	sword	wood	gupta_gen_04_pol
+gupta_gen_04_pol	gupta_gen_04_pol	gupta_gen_04_pol	gupta_gen_04_pol	cloth	sword	wood	gupta_gen_04_pol
+gupta_gen_05	gupta_gen_05	gupta_gen_05	gupta_gen_05	chainmail	sword	wood	gupta_gen_05_pol
+gupta_gen_05_pol	gupta_gen_05_pol	gupta_gen_05_pol	gupta_gen_05_pol	cloth	sword	wood	gupta_gen_05_pol
+gupta_gen_06	gupta_gen_06	gupta_gen_06	gupta_gen_06	chainmail	sword	wood	gupta_gen_06_pol
+gupta_gen_06_pol	gupta_gen_06_pol	gupta_gen_06_pol	gupta_gen_06_pol	cloth	sword	wood	gupta_gen_06_pol
+gupta_agent_dignitary_01	gupta_agent_dignitary_01		gupta_agent_dignitary_01	cloth	sword	body	gupta_agent_dignitary_01
+gupta_agent_spy_01	gupta_agent_spy_01		gupta_agent_spy_01	cloth	sword	body	gupta_agent_spy_01
+gupta_agent_champion_01	gupta_agent_champion_01		gupta_agent_champion_01	segmented	sword	wood	gupta_agent_champion_01
+gupta_wife_01	gupta_wife_01		gupta_wife_01	cloth	sword	body	gupta_wife_01
+gupta_wife_02	gupta_wife_02		gupta_wife_02	cloth	sword	body	gupta_wife_02
+gupta_wife_03	gupta_wife_03		gupta_wife_03	cloth	sword	body	gupta_wife_03
+gupta_wife_04	gupta_wife_04		gupta_wife_04	cloth	sword	body	gupta_wife_04
+gupta_wife_05	gupta_wife_05		gupta_wife_05	cloth	sword	body	gupta_wife_05
+gupta_wife_06	gupta_wife_06		gupta_wife_06	cloth	sword	body	gupta_wife_06

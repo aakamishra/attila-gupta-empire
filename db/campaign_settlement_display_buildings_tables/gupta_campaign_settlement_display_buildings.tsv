@@ -1,0 +1,5 @@
+building_path	model_id	is_slum	is_sieged	is_blockaded	key	state	destruction_additional_model	destruction_override_model	construction_additional_model	construction_override_model
+#campaign_settlement_display_buildings_tables;2;db/campaign_settlement_display_buildings_tables/gupta_campaign_settlement_display_buildings										
+RigidModels\campaign\settlements\religious\gupta_shikhara_01.rigid_model_v2	gupta_shikhara_temple_1	false	false	false	90601					
+RigidModels\campaign\settlements\religious\gupta_shikhara_02.rigid_model_v2	gupta_shikhara_temple_2	false	false	false	90602					
+RigidModels\campaign\settlements\religious\gupta_shikhara_03.rigid_model_v2	gupta_shikhara_temple_3	false	false	false	90603					

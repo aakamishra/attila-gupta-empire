@@ -1,0 +1,20 @@
+<VARIANT_MESH>
+	<SLOT name="base" >
+		<VARIANT_MESH>
+			<SLOT name="skin" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/skin/family_tree/Wives/female_wife_06.rigid_model_v2" />
+			</SLOT>
+			<SLOT name="facial_hair" />
+			<SLOT name="props" />
+			<SLOT name="helmets" />
+			<SLOT name="clothing" />
+			<SLOT name="cloaks" />
+			<SLOT name="greaves" />
+			<SLOT name="shield" />
+			<SLOT name="weapon_1" />
+			<SLOT name="weapon_2" />
+			<SLOT name="weapon_3" />
+			<SLOT name="weapon_4" />
+		</VARIANT_MESH>
+	</SLOT>
+</VARIANT_MESH>

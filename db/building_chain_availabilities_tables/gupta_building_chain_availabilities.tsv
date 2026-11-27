@@ -1,0 +1,5 @@
+set_id	culture	faction	id	sub_culture	campaign
+#building_chain_availabilities_tables;1;db/building_chain_availabilities_tables/gupta_building_chain_availabilities					
+att_bas_eastern_sassanid	att_cult_eastern		gupta_bca_01	att_sub_cult_eastern_gupta	
+att_bas_religion	att_cult_eastern		gupta_bca_02	att_sub_cult_eastern_gupta	
+att_bas_resources	att_cult_eastern		gupta_bca_03	att_sub_cult_eastern_gupta	

@@ -1,0 +1,148 @@
+key	text	tooltip
+#Loc;1;text/db/!gupta_technologies.loc		
+technology_node_sets_localised_name_gupta_tech_civil	Dharma & Statecraft	true
+technology_node_sets_localised_name_gupta_tech_military	Chaturanga Warfare	true
+technologies_onscreen_name_gupta_civ_maritime_customs_house	Barygaza Maritime Customs	true
+technologies_short_description_gupta_civ_maritime_customs_house	Standardised port customs houses weigh spices, silk, and precious metals efficiently across all Indian Ocean harbours.	true
+technologies_long_description_gupta_civ_maritime_customs_house	Standardised port customs houses weigh spices, silk, and precious metals efficiently across all Indian Ocean harbours.	true
+technologies_onscreen_name_gupta_civ_krishi_agronomy	Krishi-Shastra Agronomy	true
+technologies_short_description_gupta_civ_krishi_agronomy	Systematic crop rotation, monsoon calendars, and terraced canal networks multiply provincial grain yields.	true
+technologies_long_description_gupta_civ_krishi_agronomy	Systematic crop rotation, monsoon calendars, and terraced canal networks multiply provincial grain yields.	true
+technologies_onscreen_name_gupta_civ_tamrapatra_seals	Tamrapatra Copper Charters	true
+technologies_short_description_gupta_civ_tamrapatra_seals	Royal Garuda-stamped copperplate grants record land titles, guild monopolies, and tax exemptions with enduring legal clarity.	true
+technologies_long_description_gupta_civ_tamrapatra_seals	Royal Garuda-stamped copperplate grants record land titles, guild monopolies, and tax exemptions with enduring legal clarity.	true
+technologies_onscreen_name_gupta_civ_dharmashastra_codes	Classical Jurisprudence & Codes	true
+technologies_short_description_gupta_civ_dharmashastra_codes	Uniform imperial courts adjudicate commercial contracts, guild disputes, and maritime law fairly across every province.	true
+technologies_long_description_gupta_civ_dharmashastra_codes	Uniform imperial courts adjudicate commercial contracts, guild disputes, and maritime law fairly across every province.	true
+technologies_onscreen_name_gupta_civ_vidyapeetha_patronage	Vidyapeetha Patronage	true
+technologies_short_description_gupta_civ_vidyapeetha_patronage	Royal grants to classical mathas, viharas, and agrahara schools foster astronomy, medicine, and civic harmony.	true
+technologies_long_description_gupta_civ_vidyapeetha_patronage	Royal grants to classical mathas, viharas, and agrahara schools foster astronomy, medicine, and civic harmony, as witnessed by the pilgrim Faxian under Chandragupta II.	true
+technologies_onscreen_name_gupta_civ_sanatan_harmony	Dharma-Vijaya Concord	true
+technologies_short_description_gupta_civ_sanatan_harmony	Following Emperor Samudragupta's policy of cultural patronage, Gupta emissaries integrate frontier towns through temples, poetry, and charitable endowments.	true
+technologies_long_description_gupta_civ_sanatan_harmony	Following Emperor Samudragupta's policy of cultural patronage, Gupta emissaries integrate frontier towns through temples, poetry, and charitable endowments.	true
+technologies_onscreen_name_gupta_civ_monsoon_sea_guilds	Dakshina Monsoon Trade Guilds	true
+technologies_short_description_gupta_civ_monsoon_sea_guilds	Arabian Sea shipping guilds out of Barygaza and Harmosia trade spices, cotton, steel, and ivory with Aksum, Himyar, and Constantinople.	true
+technologies_long_description_gupta_civ_monsoon_sea_guilds	Arabian Sea shipping guilds out of Barygaza and Harmosia trade spices, cotton, steel, and ivory with Aksum, Himyar, and Constantinople.	true
+technologies_onscreen_name_gupta_civ_surya_siddhanta_learning	Surya Siddhanta & Golden Learning	true
+technologies_short_description_gupta_civ_surya_siddhanta_learning	Imperial patronage of mathematicians, astronomers, and poets like Kalidasa elevates Gupta prestige across the known world.	true
+technologies_long_description_gupta_civ_surya_siddhanta_learning	Imperial patronage of mathematicians, astronomers, and poets like Kalidasa elevates Gupta prestige across the known world.	true
+technologies_onscreen_name_gupta_civ_bhukti_vishaya_system	Bhukti & Vishaya Provinces	true
+technologies_short_description_gupta_civ_bhukti_vishaya_system	Dividing frontier territories into orderly bhuktis and vishayas enables swift local justice, infrastructure upkeep, and tax collection.	true
+technologies_long_description_gupta_civ_bhukti_vishaya_system	Dividing frontier territories into orderly bhuktis and vishayas enables swift local justice, infrastructure upkeep, and tax collection.	true
+technologies_onscreen_name_gupta_civ_digvijaya_mandala	Digvijaya Imperial Mandate	true
+technologies_short_description_gupta_civ_digvijaya_mandala	Following the classical ideal of righteous victory, the Gupta court projects diplomatic authority and order across all four directions.	true
+technologies_long_description_gupta_civ_digvijaya_mandala	Following the classical ideal of righteous victory, the Gupta court projects diplomatic authority and order across all four directions.	true
+technologies_onscreen_name_gupta_civ_royal_karkhana_workshops	Imperial Foundry Workshops	true
+technologies_short_description_gupta_civ_royal_karkhana_workshops	State-chartered metalworks and shipyards mass-produce rust-resistant iron fittings, bronze fittings, and luxury exports.	true
+technologies_long_description_gupta_civ_royal_karkhana_workshops	State-chartered metalworks and shipyards mass-produce rust-resistant iron fittings, bronze fittings, and luxury exports.	true
+technologies_onscreen_name_gupta_civ_bhaga_land_survey	Bhaga Land Survey	true
+technologies_short_description_gupta_civ_bhaga_land_survey	Measured agricultural assessments set a fair one-sixth royal share of the harvest, encouraging farmers to bring frontier fields under the plough.	true
+technologies_long_description_gupta_civ_bhaga_land_survey	Measured agricultural assessments set a fair one-sixth royal share of the harvest, encouraging farmers to bring frontier fields under the plough.	true
+technologies_onscreen_name_gupta_civ_wootz_craft_shrenis	Crucible Steel & Textile Shrenis	true
+technologies_short_description_gupta_civ_wootz_craft_shrenis	Master artisans refine Indian crucible steel, fine muslin weaving, and carved sandstone masonry across imperial workshops.	true
+technologies_long_description_gupta_civ_wootz_craft_shrenis	Master artisans refine Indian crucible steel, fine muslin weaving, and carved sandstone masonry across imperial workshops.	true
+technologies_onscreen_name_gupta_civ_guild_apprenticeships	Shreni Guild Apprenticeships	true
+technologies_short_description_gupta_civ_guild_apprenticeships	Master-led and chartered craft guilds maintain strict standards of workmanship, training masons, smiths, and shipwrights in every town.	true
+technologies_long_description_gupta_civ_guild_apprenticeships	Master-led and chartered craft guilds maintain strict standards of workmanship, training masons, smiths, and shipwrights in every town.	true
+technologies_onscreen_name_gupta_civ_stepwell_hydraulics	Vapi Stepwells & Canals	true
+technologies_short_description_gupta_civ_stepwell_hydraulics	Indian stone-cut stepwells, reservoirs, and Sudarshana-style sluice tanks sustain lush harvests even across the arid Makran frontier.	true
+technologies_long_description_gupta_civ_stepwell_hydraulics	Indian stone-cut stepwells, reservoirs, and Sudarshana-style sluice tanks sustain lush harvests even across the arid Makran frontier.	true
+technologies_onscreen_name_gupta_civ_nagarashreshthi_councils	Nagarashreshthi City Councils	true
+technologies_short_description_gupta_civ_nagarashreshthi_councils	Leading merchants, chief scribes, and artisan elders sit beside the royal governor to manage markets, sanitation, and civic works.	true
+technologies_long_description_gupta_civ_nagarashreshthi_councils	Leading merchants, chief scribes, and artisan elders sit beside the royal governor to manage markets, sanitation, and civic works.	true
+technologies_onscreen_name_gupta_civ_kumaramatya_council	Kumaramatya Administration	true
+technologies_short_description_gupta_civ_kumaramatya_council	Royal ministers and provincial governors trained in Pataliputra's chancery coordinate taxation, law, and frontier supply across the empire.	true
+technologies_long_description_gupta_civ_kumaramatya_council	Royal ministers and provincial governors trained in Pataliputra's chancery coordinate taxation, law, and frontier supply across the empire.	true
+technologies_onscreen_name_gupta_civ_sudarshana_reservoirs	Grand Embankment Reservoirs	true
+technologies_short_description_gupta_civ_sudarshana_reservoirs	Monumental masonry dams and lined aqueducts store seasonal rains year-round, turning frontier valleys into fertile granaries.	true
+technologies_long_description_gupta_civ_sudarshana_reservoirs	Monumental masonry dams and lined aqueducts store seasonal rains year-round, turning frontier valleys into fertile granaries.	true
+technologies_onscreen_name_gupta_civ_agrahara_endowments	Grand Agrahara Endowments	true
+technologies_short_description_gupta_civ_agrahara_endowments	Tax-free endowments sustain great centers of learning, temple hospitals, and monumental shrines across the realm.	true
+technologies_long_description_gupta_civ_agrahara_endowments	Tax-free endowments sustain great centers of learning, temple hospitals, and monumental shrines across the realm.	true
+technologies_onscreen_name_gupta_civ_suvarna_dinara_mint	Suvarna Dinara Gold Coinage	true
+technologies_short_description_gupta_civ_suvarna_dinara_mint	Pure gold dinaras struck with the Garuda banner and royal archer motif serve as the most trusted currency from the Ganges to the Red Sea.	true
+technologies_long_description_gupta_civ_suvarna_dinara_mint	Pure gold dinaras struck with the Garuda banner and royal archer motif serve as the most trusted currency from the Ganges to the Red Sea.	true
+technologies_onscreen_name_gupta_civ_nagara_temple_architecture	Nagara Temple Architecture	true
+technologies_short_description_gupta_civ_nagara_temple_architecture	Classical Gupta architectural treatises codify curved sandstone shikharas, pillared mandapas, and grand shrines of Vishnu, Shiva, and Hindu Viharas.	true
+technologies_long_description_gupta_civ_nagara_temple_architecture	Classical Gupta architectural treatises codify curved sandstone shikharas, pillared mandapas, and grand shrines of Vishnu, Shiva, and Hindu Viharas.	true
+technologies_onscreen_name_gupta_civ_imperial_revenue_ledgers	Akshapatala Revenue Ledgers	true
+technologies_short_description_gupta_civ_imperial_revenue_ledgers	Central archive clerks audit provincial granaries, customs duties, and guild loans to stamp out corruption and waste.	true
+technologies_long_description_gupta_civ_imperial_revenue_ledgers	Central archive clerks audit provincial granaries, customs duties, and guild loans to stamp out corruption and waste.	true
+technologies_onscreen_name_gupta_civ_shreni_caravan_charters	Shreni Caravan Charters	true
+technologies_short_description_gupta_civ_shreni_caravan_charters	Armed merchant guilds secure the overland roads from Gujarat and Sindh into Makran, boosting customs receipts and caravan safety.	true
+technologies_long_description_gupta_civ_shreni_caravan_charters	Armed merchant guilds secure the overland roads from Gujarat and Sindh into Makran, boosting customs receipts and caravan safety.	true
+technologies_onscreen_name_gupta_civ_arthashastra_statecraft	Arthashastra Statecraft	true
+technologies_short_description_gupta_civ_arthashastra_statecraft	Drawing on Kautilya's timeless treatises on polity, finance, and diplomacy, imperial secretaries streamline every branch of governance.	true
+technologies_long_description_gupta_civ_arthashastra_statecraft	Drawing on Kautilya's timeless treatises on polity, finance, and diplomacy, imperial secretaries streamline every branch of governance.	true
+technologies_onscreen_name_gupta_mil_dhanurveda_archery	Dhanurveda Master Archery	true
+technologies_short_description_gupta_mil_dhanurveda_archery	Intensive training with six-foot Indian bamboo longbows and incendiary siegecraft unlocks elite Sikhardhara fire-grenadiers.	true
+technologies_long_description_gupta_mil_dhanurveda_archery	Intensive training with six-foot Indian bamboo longbows and incendiary siegecraft unlocks elite Sikhardhara fire-grenadiers and elevates Dhanurdhara volley precision.	true
+technologies_onscreen_name_gupta_mil_vyuha_formations	Vyuha Battle Formations	true
+technologies_short_description_gupta_mil_vyuha_formations	Regiments drill in classical geometric battle arrays (lotus, crescent, and wedge), maintaining cohesion under missile fire.	true
+technologies_long_description_gupta_mil_vyuha_formations	Regiments drill in classical geometric battle arrays (lotus, crescent, and wedge), maintaining cohesion under missile fire.	true
+technologies_onscreen_name_gupta_mil_sindh_horse_studs	Sindh & Kamboja Warhorse Studs	true
+technologies_short_description_gupta_mil_sindh_horse_studs	Imperial breeding stations raise swift mounts for Sindhu Light Cavalry and powerful warhorses for armoured Ashvarohi shock regiments.	true
+technologies_long_description_gupta_mil_sindh_horse_studs	Imperial breeding stations raise swift mounts for Sindhu Light Cavalry and powerful warhorses for armoured Ashvarohi shock regiments.	true
+technologies_onscreen_name_gupta_mil_elephant_cavalry_screen	Combined Chaturanga Tactics	true
+technologies_short_description_gupta_mil_elephant_cavalry_screen	Coordinated archery volleys, elephant breakthroughs, and heavy Ashvarohi flank envelopments overwhelm opposing armies.	true
+technologies_long_description_gupta_mil_elephant_cavalry_screen	Coordinated archery volleys, elephant breakthroughs, and heavy Ashvarohi flank envelopments overwhelm opposing armies.	true
+technologies_onscreen_name_gupta_mil_khanda_armouries	Khanda & Mail Armouries	true
+technologies_short_description_gupta_mil_khanda_armouries	Standardised royal armouries equip infantry regiments with double-edged Indian khanda swords, iron chainmail, and domed steel helmets.	true
+technologies_long_description_gupta_mil_khanda_armouries	Standardised royal armouries equip infantry regiments with double-edged Indian khanda swords, iron chainmail, and domed steel helmets.	true
+technologies_onscreen_name_gupta_mil_frontier_levy_muster	Frontier Levy Muster	true
+technologies_short_description_gupta_mil_frontier_levy_muster	Structured provincial call-ups drill local spearmen and shield-bearers into reliable garrison and field regiments.	true
+technologies_long_description_gupta_mil_frontier_levy_muster	Structured provincial call-ups drill local spearmen and shield-bearers into reliable garrison and field regiments.	true
+technologies_onscreen_name_gupta_mil_yantra_siegecraft	Yantra Siege Engineering	true
+technologies_short_description_gupta_mil_yantra_siegecraft	Indian military engineers construct heavy torsion engines, fire-pots, and siege barges to breach stone fortresses.	true
+technologies_long_description_gupta_mil_yantra_siegecraft	Indian military engineers construct heavy torsion engines, fire-pots, and siege barges to breach stone fortresses.	true
+technologies_onscreen_name_gupta_mil_iron_pillar_metallurgy	Iron Pillar Metallurgy	true
+technologies_short_description_gupta_mil_iron_pillar_metallurgy	Master Gupta smiths forge corrosion-resistant high-carbon steel blades, laminated cuirasses, and reinforced arrowheads.	true
+technologies_long_description_gupta_mil_iron_pillar_metallurgy	Master Gupta smiths forge corrosion-resistant high-carbon steel blades, laminated cuirasses, and reinforced arrowheads.	true
+technologies_onscreen_name_gupta_mil_ashva_shastra	Ashva-Shastra Horsemanship	true
+technologies_short_description_gupta_mil_ashva_shastra	Classical Indian military treatises organise Level 1 infantry musters (Forest Levy Spearmen and Gujarat Shield Bearers) alongside trained frontier horsemen.	true
+technologies_long_description_gupta_mil_ashva_shastra	Classical Indian military treatises organise Level 1 infantry musters (Forest Levy Spearmen and Gujarat Shield Bearers) alongside trained frontier horsemen.	true
+technologies_onscreen_name_gupta_mil_samanta_contingents	Samanta Feudatory Contingents	true
+technologies_short_description_gupta_mil_samanta_contingents	Allied frontier princes and guild militias contribute veteran shock troops and skilled skirmishers to the expeditionary host.	true
+technologies_long_description_gupta_mil_samanta_contingents	Allied frontier princes and guild militias contribute veteran shock troops and skilled skirmishers to the expeditionary host.	true
+technologies_onscreen_name_gupta_mil_katar_urumi_masters	Shastra-Vidya Martial Schools	true
+technologies_short_description_gupta_mil_katar_urumi_masters	Classical Shastra-Vidya weapon academies drill vanguard shock troops in the curved nistrimsha blade and twin chhurika combat daggers.	true
+technologies_long_description_gupta_mil_katar_urumi_masters	Classical Shastra-Vidya weapon academies drill vanguard Nistrimsha Skirmishers and covert Chhurika Infiltrators in sweeping bladework and close-quarters ambush tactics.	true
+technologies_onscreen_name_gupta_mil_vikramaditya_royal_guard	Vikramaditya's Royal Guard	true
+technologies_short_description_gupta_mil_vikramaditya_royal_guard	Hand-picked Vira Champions, Royal Khadgadhara, and Kunta Heavy Spearmen sworn to the Garuda banner form the unbreakable heart of the Gupta battle line.	true
+technologies_long_description_gupta_mil_vikramaditya_royal_guard	Hand-picked Vira Champions, Royal Khadgadhara, and Kunta Heavy Spearmen sworn to the Garuda banner form the unbreakable heart of the Gupta battle line.	true
+technologies_onscreen_name_gupta_mil_frontier_skandhavara	Skandhavara Fortress Camps	true
+technologies_short_description_gupta_mil_frontier_skandhavara	Permanent fortified military colonies guard mountain passes and trade roads, unlocking Tier 3 barracks and upgrading Gujarat Shield Bearers into elite Kunta Heavy Spearmen.	true
+technologies_long_description_gupta_mil_frontier_skandhavara	Permanent fortified military colonies guard mountain passes and trade roads, unlocking Tier 3 barracks and upgrading Gujarat Shield Bearers into elite Kunta Heavy Spearmen.	true
+technologies_onscreen_name_gupta_mil_imperial_arsenals	Imperial Arsenals & Shipyards	true
+technologies_short_description_gupta_mil_imperial_arsenals	Grand coastal armouries and Barygaza dockyards outfit heavy war galleys, siege barges, and elite land regiments.	true
+technologies_long_description_gupta_mil_imperial_arsenals	Grand coastal armouries and Barygaza dockyards outfit heavy war galleys, siege barges, and elite land regiments.	true
+technologies_onscreen_name_gupta_mil_mahasenapati_reviews	Mahasenapati Muster Reviews	true
+technologies_short_description_gupta_mil_mahasenapati_reviews	Regular inspections by the Supreme Commander enforce drill standards, weapon maintenance, and camp fortifications.	true
+technologies_long_description_gupta_mil_mahasenapati_reviews	Regular inspections by the Supreme Commander enforce drill standards, weapon maintenance, and camp fortifications.	true
+technologies_onscreen_name_gupta_mil_ashvarohi_shock_charge	Ashvarohi Shock Cavalry	true
+technologies_short_description_gupta_mil_ashvarohi_shock_charge	Armoured noble horsemen deliver devastating couched-lance charges before drawing straight khandas in the melee.	true
+technologies_long_description_gupta_mil_ashvarohi_shock_charge	Armoured noble horsemen deliver devastating couched-lance charges before drawing straight khandas in the melee.	true
+technologies_onscreen_name_gupta_mil_maratha_domed_helms	Tempered Steel Helmets & Mail	true
+technologies_short_description_gupta_mil_maratha_domed_helms	Smooth rounded steel domes with mail aventails and gilded scale corselets shield elite infantry and horsemen from arrows and sabres.	true
+technologies_long_description_gupta_mil_maratha_domed_helms	Smooth rounded steel domes with mail aventails and gilded scale corselets shield elite infantry and horsemen from arrows and sabres.	true
+technologies_onscreen_name_gupta_mil_regular_dinara_pay	Standardised Dinara Pay	true
+technologies_short_description_gupta_mil_regular_dinara_pay	Reliable coin stipends paid directly from the royal treasury keep expeditionary soldiers loyal on distant campaigns.	true
+technologies_long_description_gupta_mil_regular_dinara_pay	Reliable coin stipends paid directly from the royal treasury keep expeditionary soldiers loyal on distant campaigns.	true
+technologies_onscreen_name_gupta_mil_chaturanga_doctrine	Chaturanga Four-Fold Doctrine	true
+technologies_short_description_gupta_mil_chaturanga_doctrine	Infantry, archers, cavalry, and war elephants operate in classical four-fold mutual support under a unified command structure.	true
+technologies_long_description_gupta_mil_chaturanga_doctrine	Infantry, archers, cavalry, and war elephants operate in classical four-fold mutual support under a unified command structure.	true
+technologies_onscreen_name_gupta_mil_guptachara_networks	Guptachara Intelligence Network	true
+technologies_short_description_gupta_mil_guptachara_networks	Secret scouts, couriers, and frontier informants expose enemy movements and secure hidden supply caches.	true
+technologies_long_description_gupta_mil_guptachara_networks	Secret scouts, couriers, and frontier informants expose enemy movements and secure hidden supply caches.	true
+technologies_onscreen_name_gupta_mil_bhandagara_logistics	Bhandagara Supply Trains	true
+technologies_short_description_gupta_mil_bhandagara_logistics	Ox-cart convoys and coastal supply dhows sustain Gupta field armies deep in arid western territory.	true
+technologies_long_description_gupta_mil_bhandagara_logistics	Ox-cart convoys and coastal supply dhows sustain Gupta field armies deep in arid western territory.	true
+technologies_onscreen_name_gupta_mil_dhanurveda_samhita	Grand Dhanurveda Samhita	true
+technologies_short_description_gupta_mil_dhanurveda_samhita	The classical synthesis of Indian military science, uniting disciplined drill, combined-arms doctrine, and command authority.	true
+technologies_long_description_gupta_mil_dhanurveda_samhita	The classical synthesis of Indian military science, uniting disciplined drill, combined-arms doctrine, and command authority.	true
+technologies_onscreen_name_gupta_mil_sarva_yoddha_drill	Imperial Martial Academies	true
+technologies_short_description_gupta_mil_sarva_yoddha_drill	Every regiment trains in cross-discipline weapon drills, elevating frontier levies into seasoned campaign veterans.	true
+technologies_long_description_gupta_mil_sarva_yoddha_drill	Every regiment trains in cross-discipline weapon drills, elevating frontier levies into seasoned campaign veterans.	true
+technologies_onscreen_name_gupta_mil_gaja_shastra_elephants	Gaja-Shastra War Elephants	true
+technologies_short_description_gupta_mil_gaja_shastra_elephants	Dedicated royal elephant trainers clad Indian war elephants in iron brow-plates and fortified howdahs to shatter enemy battle lines.	true
+technologies_long_description_gupta_mil_gaja_shastra_elephants	Dedicated royal elephant trainers clad Indian war elephants in iron brow-plates and fortified howdahs to shatter enemy battle lines.	true

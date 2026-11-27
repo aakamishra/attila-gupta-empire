@@ -1,0 +1,5 @@
+effect	icon	priority	icon_negative
+#effects_tables;1;db/effects_tables/gupta_effects			
+att_effect_religion_conversion_hinduism	religion_hinduism_positive.png	104	religion_hinduism_negative.png
+att_effect_religion_conversion_hinduism_faction	religion_hinduism_positive.png	104	religion_hinduism_negative.png
+att_effect_religion_osmosis_hinduism	religion_hinduism_positive.png	104	religion_hinduism_negative.png

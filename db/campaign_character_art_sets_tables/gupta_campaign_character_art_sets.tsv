@@ -1,0 +1,38 @@
+agent_type	art_set_id	culture	subculture	faction	is_custom	is_male	group
+#campaign_character_art_sets_tables;5;db/campaign_character_art_sets_tables/gupta_campaign_character_art_sets							
+general	gupta_general_frontend	att_cult_eastern		att_fact_makran	true	true	main
+champion	gupta_agent_champion			att_fact_makran	false	true	main_bel
+dignitary	gupta_agent_dignitary			att_fact_makran	false	true	main_bel
+spy	gupta_agent_spy			att_fact_makran	false	true	main_bel
+general	gupta_general_01	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_02	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_03	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_04	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_05	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_06	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_07	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_08	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_09	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_10	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_11	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_12	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_13	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_14	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_15	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_16	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_17	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_18	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_19	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_20	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_21	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_22	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_23	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_general_24	att_cult_eastern		att_fact_makran	false	true	main
+general	gupta_wife_01	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_02	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_03	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_04	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_05	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_06	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_07	att_cult_eastern		att_fact_makran	false	false	main
+general	gupta_wife_08	att_cult_eastern		att_fact_makran	false	false	main

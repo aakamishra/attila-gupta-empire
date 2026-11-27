@@ -1,0 +1,5 @@
+missile_weapon	projectile
+#missile_weapons_to_projectiles_tables;0;db/missile_weapons_to_projectiles_tables/gupta_missile_weapons_to_projectiles	
+gupta_bamboo_longbow	gupta_bamboo_arrow_heavy
+gupta_bamboo_longbow	att_arrow_long_flaming
+gupta_bamboo_longbow	att_arrow_long_whistling

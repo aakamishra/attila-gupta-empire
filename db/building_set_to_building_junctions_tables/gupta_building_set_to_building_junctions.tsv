@@ -1,0 +1,4 @@
+building_chain	building_level	building_set	exclude
+#building_set_to_building_junctions_tables;0;db/building_set_to_building_junctions_tables/gupta_building_set_to_building_junctions			
+gupta_bch_religion_hinduism		att_building_set_religion	false
+gupta_bch_religion_hinduism_minor		att_building_set_religion	false

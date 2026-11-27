@@ -1,0 +1,5 @@
+dilemma_key	id	option_key	value
+#cdir_events_dilemma_option_junctions_tables;2;db/cdir_events_dilemma_option_junctions_tables/gupta_cdir_events_dilemma_option_junctions			
+gupta_dilemma_patronage_of_dharma	90201	CND_CAMPAIGN	main_attila
+gupta_dilemma_patronage_of_dharma	90202	GEN_TARGET_NONE	
+gupta_dilemma_patronage_of_dharma	90203	VAR_CHANCE	100

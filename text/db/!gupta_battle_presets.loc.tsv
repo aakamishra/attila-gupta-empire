@@ -1,0 +1,8 @@
+key	text	tooltip
+#Loc;1;text/db/!gupta_battle_presets.loc		
+campaign_battle_presets_onscreen_name_gupta_preset_pura_citadel	Pura (Gupta Citadel)	true
+campaign_battle_presets_onscreen_name_gupta_preset_river_fortress	Sindhu River City (Gupta)	true
+campaign_battle_presets_onscreen_name_gupta_preset_harmosia_port	Harmosia (Gupta Port)	true
+campaign_battle_presets_onscreen_name_gupta_preset_barygaza_port	Barygaza (Gupta Coast)	true
+campaign_battle_presets_onscreen_name_gupta_preset_phra_town	Phra Temple Town (Gupta)	true
+campaign_battle_presets_onscreen_name_gupta_preset_harmosia_town	Harmosia Harbour (Gupta Town)	true

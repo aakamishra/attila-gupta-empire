@@ -1,0 +1,4 @@
+campaign_key	faction_key	culture	subculture	key	technology_category
+#technology_node_sets_tables;1;db/technology_node_sets_tables/gupta_technology_node_sets					
+	att_fact_makran			gupta_tech_civil	rom_roman_civ_top
+	att_fact_makran			gupta_tech_military	rom_roman_mil_top

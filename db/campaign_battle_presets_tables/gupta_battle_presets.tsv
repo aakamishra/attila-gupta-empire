@@ -1,0 +1,8 @@
+battle_type	coord_x	coord_y	key	tile_upgrade	is_unique_settlement	campaign_map
+#campaign_battle_presets_tables;4;db/campaign_battle_presets_tables/gupta_battle_presets						
+settlement_standard	0.884	0.746	gupta_preset_pura_citadel		false	1564135515
+settlement_standard	0.695	0.585	gupta_preset_river_fortress		false	1564135515
+port_assault	0.842	0.754	gupta_preset_harmosia_port		false	1564135515
+port_assault	0.792	0.75	gupta_preset_barygaza_port		false	1564135515
+settlement_unfortified	0.9	0.669	gupta_preset_phra_town		false	1564135515
+unfortified_port	0.842	0.754	gupta_preset_harmosia_town		false	1564135515

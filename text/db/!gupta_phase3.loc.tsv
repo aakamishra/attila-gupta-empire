@@ -1,0 +1,80 @@
+key	text	tooltip
+#Loc;1;text/db/!gupta_phase3.loc		
+religions_onscreen_att_rel_hinduism	Hinduism	true
+effects_description_att_effect_religion_conversion_hinduism	Religious influence: %+n Hinduism	true
+effects_description_att_effect_religion_conversion_hinduism_faction	Religious influence: %+n Hinduism	true
+effects_description_att_effect_religion_osmosis_hinduism	Religious osmosis: %+n Hinduism	true
+effect_bundles_localised_title_att_bundle_rel_hinduism	Hinduism: Golden Age of Dharma	true
+effect_bundles_localised_description_att_bundle_rel_hinduism	The Gupta Empire's patronage of trade, learning, and Sanatan Dharma ushers in a Golden Age of prosperity.	true
+effect_bundles_localised_title_gupta_bundle_golden_age	Chandragupta II's Western Expedition	true
+effect_bundles_localised_description_gupta_bundle_golden_age	Gupta administrators, merchants, and scholars bring the Golden Age of Dharma and Hindu devotion to Pura.	true
+effect_bundles_localised_title_gupta_faction_trait_golden_age	Imperial House of Gupta	true
+effect_bundles_localised_description_gupta_faction_trait_golden_age	Heirs of Samudragupta and Chandragupta Vikramaditya, patrons of commerce, temples, and the four-fold Chaturanga army.	true
+building_chains_chain_tooltip_gupta_bch_religion_hinduism	Hinduism (Major Temple)	true
+building_chains_encyclopedia_name_gupta_bch_religion_hinduism	Hindu Temple (Provincial Capital)	true
+building_chains_encyclopedia_description_gupta_bch_religion_hinduism	Hindu shrines, mandirs, and great Nagara temples of Vishnu, Shiva, and Hindu Viharas spread Sanatan Dharma across the province while fostering commerce, sanitation, martial resolve, and learning.	true
+building_chains_chain_tooltip_gupta_bch_religion_hinduism_minor	Hinduism (Frontier Shrine)	true
+building_chains_encyclopedia_name_gupta_bch_religion_hinduism_minor	Hindu Shrine (Minor Settlement)	true
+building_chains_encyclopedia_description_gupta_bch_religion_hinduism_minor	Frontier Hindu shrines, town mandirs, and sacred tirthas anchor Sanatan Dharma in minor settlements like Harmosia and Phra.	true
+building_culture_variants_name_gupta_bld_hindu_shrine_1	Village Shrine	true
+building_short_description_texts_short_description_gupta_bld_hindu_shrine_1	A humble sacred shrine of flowers, lamps, and carved stone bringing Dharma to the frontier.	true
+building_flavour_texts_flavour_gupta_bld_hindu_shrine_1	Even on the arid western fringes of Makran, Gupta settlers raise open-air stone shrines dedicated to the Devas. Incense, oil lamps, and daily Vedic recitations anchor the community and draw local townsfolk toward Hinduism.	true
+building_culture_variants_name_gupta_bld_hindu_mandir_2	Mandir	true
+building_short_description_texts_short_description_gupta_bld_hindu_mandir_2	A sculpted stone Gupta mandir with a rising shikhara tower, enabling priests and spreading Dharma.	true
+building_flavour_texts_flavour_gupta_bld_hindu_mandir_2	Modeled after the classic sandstone temples of Mathura and Deogarh, the Mandir houses a pillared mandapa hall and sanctum sanctorum. Learned acharyas and temple priests organize festivals, charity, and conversion across the province.	true
+building_culture_variants_name_gupta_bld_hindu_vishnu_3	Temple of Vishnu	true
+building_short_description_texts_short_description_gupta_bld_hindu_vishnu_3	A grand Vaishnava temple honoring Vishnu the Preserver, richly endowed by maritime merchant guilds.	true
+building_flavour_texts_flavour_gupta_bld_hindu_vishnu_3	Devout Vaishnavas like Emperor Chandragupta II-styled Paramabhagavata-lavishly patronized temples of Vishnu. Merchant shrenis gather in its colonnaded courtyards, funding sea voyages and boosting imperial trade and commercial wealth.	true
+building_culture_variants_name_gupta_bld_hindu_shiva_3	Temple of Shiva	true
+building_short_description_texts_short_description_gupta_bld_hindu_shiva_3	A monumental Shaiva temple with sacred bathing tanks that purify the city and temper warrior armour & discipline.	true
+building_flavour_texts_flavour_gupta_bld_hindu_shiva_3	Built around terraced stone stepwells and purifying temple tanks, the Temple of Shiva brings clean water and sanitation to crowded quarters while warrior devotees bless their mail and train in steadfast defensive discipline.	true
+building_culture_variants_name_gupta_bld_hindu_vihara_3	Hindu Vihara	true
+building_short_description_texts_short_description_gupta_bld_hindu_vihara_3	A grand Hindu monastic hall and vidyapeetha under Gupta royal patronage, accelerating scholarship and research.	true
+building_flavour_texts_flavour_gupta_bld_hindu_vihara_3	Modelled on the great Hindu viharas, mathas, and agraharas endowed by Gupta emperors, this pillared complex of shrines, libraries, and lecture halls gathers Indian scholars, astronomers, mathematicians, and physicians to advance imperial learning.	true
+building_culture_variants_name_gupta_bld_hindu_minor_1	Frontier Shrine	true
+building_short_description_texts_short_description_gupta_bld_hindu_minor_1	A local roadside shrine of carved sandstone bringing Sanatan Dharma to minor frontier settlements.	true
+building_flavour_texts_flavour_gupta_bld_hindu_minor_1	Small sandstone shrines along caravan roads and coastal quays gather farmers, sailors, and garrison soldiers for evening lamps and Vedic hymns.	true
+building_culture_variants_name_gupta_bld_hindu_minor_2	Town Mandir	true
+building_short_description_texts_short_description_gupta_bld_hindu_minor_2	A pillared sandstone mandir with a rising shikhara tower serving minor towns and trading ports.	true
+building_flavour_texts_flavour_gupta_bld_hindu_minor_2	Built by local merchant guilds and garrison commanders, the Town Mandir raises a distinct Nagara spire above the rooftops, reinforcing civic order and Hindu devotion.	true
+building_culture_variants_name_gupta_bld_hindu_minor_3	Sacred Tirtha	true
+building_short_description_texts_short_description_gupta_bld_hindu_minor_3	A celebrated pilgrimage sanctuary with stepped bathing tanks drawing merchants and devotees across the frontier.	true
+building_flavour_texts_flavour_gupta_bld_hindu_minor_3	Sacred tirthas combine stepped water tanks, shaded dharamshalas, and richly carved shikhara shrines, purifying the town while enriching local commerce.	true
+names_name_900001001	Amrakardava	true
+names_name_900001002	Virasena	true
+names_name_900001003	Prithvishena	true
+names_name_900001004	Shikharaswami	true
+names_name_900001005	Chakrapalita	true
+names_name_900001006	Harishena	true
+names_name_900001007	Govindagupta	true
+names_name_900001008	Kumaragupta	true
+names_name_900001009	Skandagupta	true
+names_name_900001010	Samudragupta	true
+names_name_900001011	Vishnugupta	true
+names_name_900001012	Budhagupta	true
+names_name_900001013	Narasimhagupta	true
+names_name_900001014	Ghatotkacha	true
+names_name_900001015	Kalidasa	true
+names_name_900001016	Aryabhata	true
+names_name_900001017	Varahamihira	true
+names_name_900001018	Vishakhadatta	true
+names_name_900001019	Amarasimha	true
+names_name_900001020	Devagupta	true
+names_name_900001021	Ramagupta	true
+names_name_900001022	Parnadatta	true
+names_name_900001023	Bhaskaravarman	true
+names_name_900001024	Yashodharman	true
+names_name_900001025	Dhruvadevi	true
+names_name_900001026	Prabhavatigupta	true
+names_name_900001027	Kumaradevi	true
+names_name_900001028	Dattadevi	true
+names_name_900001029	Anantadevi	true
+names_name_900001030	Kuberanaga	true
+names_name_900001031	Devaki	true
+names_name_900001032	Arundhati	true
+names_name_900001033	Vasavadatta	true
+names_name_900001034	Shakuntala	true
+political_parties_name_localised_gupta_politics_imperial_house	Imperial House of Gupta	true
+political_parties_description_localised_gupta_politics_imperial_house	Dispatched west by Maharajadhiraja Chandragupta II Vikramaditya of Pataliputra and led in the field by Mahasenapati Amrakardava, the Imperial House commands the Gupta Western Expedition from Pura in the name of Sanatan Dharma.	true
+political_parties_name_localised_gupta_politics_samantas	Council of Samantas	true
+political_parties_description_localised_gupta_politics_samantas	Feudatory princes, guild-masters, and frontier mahadandanayakas who supply troops and tribute to the Gupta throne, yet watch closely for any sign of imperial weakness.	true

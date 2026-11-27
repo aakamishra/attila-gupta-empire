@@ -1,0 +1,11 @@
+"workshopitem"
+{
+	"appid"				"325610"
+	"publishedfileid"	"0"
+	"contentfolder"		"C:\Users\aakam\Documents\mods\AttilaMods\attila\gupta_mod\release\stage"
+	"previewfile"		"C:\Users\aakam\Documents\mods\AttilaMods\attila\gupta_mod\release\gupta_mod.png"
+	"title"				"Gupta Empire (395 CE): Western Frontier Expedition"
+	"description"		"Adds the Gupta Empire (395 CE) under Chandragupta II Vikramaditya as a playable Grand Campaign and Custom Battle faction on an independent subculture (att_sub_cult_eastern_gupta), with twelve Nagara Shikhara battle cities and ports, twenty-one land and naval units, forty-eight technologies, custom Hinduism temple chains, and epigraphic court offices. No DLC required."
+	"changenote"		"v1.0 Initial Release: Gupta subculture, twelve 3D battle cities and ports, dedicated Nagara/Grama conversion chain, twenty-one land and naval units, forty-eight technologies, Hinduism religion, and six Custom Battle presets."
+	"visibility"		"2"
+}

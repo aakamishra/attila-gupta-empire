@@ -1,0 +1,10 @@
+building_level_key	culture	faction	key	sprawl_piece_level	sprawl_piece_type	sub_culture	building_model_id	construction_model_id
+#campaign_settlement_display_building_ids_tables;1;db/campaign_settlement_display_building_ids_tables/gupta_campaign_settlement_display_building_ids								
+gupta_bld_hindu_shrine_1			gupta_bld_hindu_shrine_1	0			gupta_shikhara_temple_1	building_construction
+gupta_bld_hindu_mandir_2			gupta_bld_hindu_mandir_2	0			gupta_shikhara_temple_2	building_construction
+gupta_bld_hindu_vishnu_3			gupta_bld_hindu_vishnu_3	0			gupta_shikhara_temple_3	building_construction
+gupta_bld_hindu_shiva_3			gupta_bld_hindu_shiva_3	0			gupta_shikhara_temple_3	building_construction
+gupta_bld_hindu_vihara_3			gupta_bld_hindu_vihara_3	0			gupta_shikhara_temple_3	building_construction
+gupta_bld_hindu_minor_1			gupta_bld_hindu_minor_1	0			gupta_shikhara_temple_1	building_construction
+gupta_bld_hindu_minor_2			gupta_bld_hindu_minor_2	0			gupta_shikhara_temple_2	building_construction
+gupta_bld_hindu_minor_3			gupta_bld_hindu_minor_3	0			gupta_shikhara_temple_3	building_construction

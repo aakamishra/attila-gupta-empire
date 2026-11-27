@@ -1,0 +1,3 @@
+can_make_client_states	can_make_confederations	can_make_vassals	subculture
+#diplomatic_action_subculture_restrictions_tables;0;db/diplomatic_action_subculture_restrictions_tables/gupta_diplomatic_action_subculture_restrictions			
+false	false	true	att_sub_cult_eastern_gupta

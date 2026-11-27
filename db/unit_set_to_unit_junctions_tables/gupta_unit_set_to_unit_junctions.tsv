@@ -1,0 +1,23 @@
+exclude	unit_caste	unit_category	unit_class	unit_record	unit_set
+#unit_set_to_unit_junctions_tables;0;db/unit_set_to_unit_junctions_tables/gupta_unit_set_to_unit_junctions					
+false				gupta_forest_levy_spearmen	att_unit_set_sassanid_levy
+false				gupta_deccan_skirmishers	att_unit_set_sassanid_levy
+false				gupta_gujarat_shield_bearers	att_unit_set_sassanid_infantry
+false				gupta_khandadhara	att_unit_set_sassanid_infantry
+false				gupta_dhanurdhara	att_unit_set_sassanid_infantry
+false				gupta_urumi_skirmishers	att_unit_set_sassanid_infantry
+false				gupta_katar_infiltrators	att_unit_set_sassanid_infantry
+false				gupta_sikhardhara	att_unit_set_sassanid_infantry
+false				gupta_royal_khadgadhara	att_unit_set_sassanid_infantry
+false				gupta_vira_champions	att_unit_set_sassanid_infantry
+false				gupta_kunta_heavy_spearmen	att_unit_set_sassanid_infantry
+false				gupta_royal_khadgadhara	att_unit_set_sassanid_immortals
+false				gupta_vira_champions	att_unit_set_sassanid_immortals
+false				gupta_kunta_heavy_spearmen	att_unit_set_sassanid_immortals
+false				gupta_ashvarohi	att_unit_set_sassanid_azedan
+false				gupta_royal_khadgadhara	att_unit_set_sassanid_azedan
+false				gupta_kunta_heavy_spearmen	att_unit_set_sassanid_azedan
+false				gupta_indian_war_elephants	att_unit_set_sassanid_azedan
+false				gupta_sindhu_light_cavalry	att_unit_set_sassanid_cavalry
+false				gupta_ashvarohi	att_unit_set_sassanid_cavalry
+false				gupta_indian_war_elephants	att_unit_set_sassanid_elephants

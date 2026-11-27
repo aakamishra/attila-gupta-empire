@@ -1,0 +1,11 @@
+key	localised_description	localised_title	ui_icon	bundle_target
+#effect_bundles_tables;1;db/effect_bundles_tables/gupta_phase3b_effect_bundles				
+gupta_bundle_india_trade_route	Monsoon merchant fleets from Barygaza and Gujarat pour Indian spices, silk, gems, and dyes through Harmosia's harbour into the Arabian Sea trade lanes. Keep Harmosia open and unblockaded - if an enemy fleet blockades or captures Harmosia, maritime trade income halts immediately!	Gupta Heartland Maritime Trade (Harmosia)	trade_positive.png	faction
+gupta_bundle_harmosia_entrepot	Monsoon merchant dhows from Barygaza unload Gupta Heartland spices, silk, precious gems, and indigo dyes directly into Harmosia's harbour for maritime export across the Arabian Sea. If Harmosia is blockaded, besieged, or lost, these shipments halt immediately!	Barygaza Monsoon Imports	trade_positive.png	region
+gupta_bundle_edict_dharma_vijaya	Royal inscriptions, charitable donations, and Vedic recitations spread Sanatan Dharma and calm frontier unrest.	Dharma-Vijaya	religion_positive.png	province
+gupta_bundle_edict_shreni_charter	Empowers Indian merchant shrenis to finance maritime shipping, markets, and civic building across the province.	Shreni Guild Charter	trade_positive.png	province
+gupta_bundle_edict_chaturanga_muster	Calls up the four-fold Chaturanga levy - infantry, archers, cavalry, and elephants - at reduced muster cost.	Chaturanga Muster	faction_leader_positive.png	province
+gupta_bundle_edict_vidyapeetha	Supports imperial astronomers, mathematicians, physicians, and stepwell engineers across the province.	Vidyapeetha Patronage	faction_leader_positive.png	province
+gupta_bundle_patron_vishnu	Royal patronage of Vishnu's temples strengthens maritime trade guilds and imperial customs revenue.	Vaishnava Shreni Patronage	religion_hinduism_positive.png	faction
+gupta_bundle_patron_shiva	Warrior devotees blessed in Shiva's name march with iron discipline and lower campaign upkeep.	Shaiva Martial Orders	religion_hinduism_positive.png	faction
+gupta_bundle_patron_vihara	Endowments to Hindu Viharas accelerate imperial philosophy, astronomy, and civic order.	Vidyapeetha Scholarship	religion_hinduism_positive.png	faction

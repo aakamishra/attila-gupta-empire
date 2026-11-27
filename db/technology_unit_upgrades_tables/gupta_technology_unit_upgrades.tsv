@@ -1,0 +1,3 @@
+cost	target_unit	technology	unit
+#technology_unit_upgrades_tables;0;db/technology_unit_upgrades_tables/gupta_technology_unit_upgrades			
+300	gupta_kunta_heavy_spearmen	gupta_mil_frontier_skandhavara	gupta_gujarat_shield_bearers

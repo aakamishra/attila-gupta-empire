@@ -1,0 +1,4 @@
+faction_key	political_party_key
+#faction_political_parties_junctions_tables;0;db/faction_political_parties_junctions_tables/gupta_faction_political_parties_junctions	
+att_fact_makran	gupta_politics_imperial_house
+att_fact_makran	gupta_politics_samantas

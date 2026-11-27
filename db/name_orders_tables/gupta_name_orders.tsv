@@ -1,0 +1,6 @@
+name_group	order	type
+#name_orders_tables;0;db/name_orders_tables/gupta_name_orders		
+900	0	forename
+900	1	other
+900	2	clan_name
+900	3	family_name

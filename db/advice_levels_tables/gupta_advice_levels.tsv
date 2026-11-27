@@ -1,0 +1,7 @@
+key	advice_thread	advice_thread_level	points_needed	game_area	category	sub_category	max_repeat_count	repeat_interval	pause_battle	priority_level	high_verbosity_only	locatable	parameter	on_display_script	on_click_script	suppressible	uninhibitable	audio_clip	advisor_name	for_loading_screen	movie_link
+#advice_levels_tables;3;db/advice_levels_tables/gupta_advice_levels																					
+2139675001	gupta_advice_intro_flyby_1	1	1	Campaign	Advice	Camera Fly-bys	0	0	false	0	false	false	none			false	false	n	flyby_advisor	false	
+2139675002	gupta_advice_intro_flyby_2	1	1	Campaign	Advice	Camera Fly-bys	0	0	false	0	false	false	none			false	false	n	flyby_advisor	false	
+2139675003	gupta_advice_intro_flyby_3	1	1	Campaign	Advice	Camera Fly-bys	0	0	false	0	false	false	none			false	false	n	flyby_advisor	false	
+2139675004	gupta_advice_intro_flyby_4	1	1	Campaign	Advice	Camera Fly-bys	0	0	false	0	false	false	none			false	false	n	flyby_advisor	false	
+2139675005	gupta_advice_intro_flyby_5	1	1	Campaign	Advice	Camera Fly-bys	0	0	false	0	false	false	none			false	false	n	flyby_advisor	false	

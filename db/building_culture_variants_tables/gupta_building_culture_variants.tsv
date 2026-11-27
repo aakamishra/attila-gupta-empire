@@ -1,0 +1,10 @@
+building	culture	battlefield_building	artpiece	artpiece_animated	description	icon	subculture	faction	disables	short_description	flavour	display_tooltip
+#building_culture_variants_tables;3;db/building_culture_variants_tables/gupta_building_culture_variants												
+gupta_bld_hindu_shrine_1			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_shrine_1			false	gupta_bld_hindu_shrine_1	gupta_bld_hindu_shrine_1	true
+gupta_bld_hindu_mandir_2			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_mandir_2			false	gupta_bld_hindu_mandir_2	gupta_bld_hindu_mandir_2	true
+gupta_bld_hindu_vishnu_3			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_vishnu_3			false	gupta_bld_hindu_vishnu_3	gupta_bld_hindu_vishnu_3	true
+gupta_bld_hindu_shiva_3			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_shiva_3			false	gupta_bld_hindu_shiva_3	gupta_bld_hindu_shiva_3	true
+gupta_bld_hindu_vihara_3			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_vihara_3			false	gupta_bld_hindu_vihara_3	gupta_bld_hindu_vihara_3	true
+gupta_bld_hindu_minor_1			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_shrine_1			false	gupta_bld_hindu_minor_1	gupta_bld_hindu_minor_1	true
+gupta_bld_hindu_minor_2			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_mandir_2			false	gupta_bld_hindu_minor_2	gupta_bld_hindu_minor_2	true
+gupta_bld_hindu_minor_3			campaign_sho_castle_1_fort		PLACEHOLDER	gupta_bld_hindu_vishnu_3			false	gupta_bld_hindu_minor_3	gupta_bld_hindu_minor_3	true

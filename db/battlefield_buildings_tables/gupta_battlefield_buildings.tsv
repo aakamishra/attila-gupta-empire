@@ -1,0 +1,104 @@
+key	category	model	audio_material	hit_points	gun_type	onscreen_name	ignition_threshold	radar_icon	visible_in_public_ted	fortwall_penetration_chance	collision_3d	destruct_thresholds	joiner	auxiliary	burn_rate	height_map_mesh	can_burn	visibility_mode	blood_pack_model_override_folder
+#battlefield_buildings_tables;19;db/battlefield_buildings_tables/gupta_battlefield_buildings																			
+gupta_marchingcamp_equipment01	incidental	gupta_marchingcamp_equipment01	stone	10		building	300		true	0	true		false	false	1	false	true	none	
+gupta_villa_wall_pillar	generic	gupta_villa_wall_pillar	wood	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_garden_fountain	incidental	gupta_garden_fountain	stone	20			300		true	0	true		false	false	1	false	false	none	
+gupta_garden_pool_1	incidental	gupta_garden_pool_1	stone	10		building	300		true	0	true		false	false	1	false	false	none	
+gupta_market_stand_persian_1	incidental	gupta_market_stand_persian_1	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_market_stand_persian_2	incidental	gupta_market_stand_persian_2	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_market_stand_persian_3	incidental	gupta_market_stand_persian_3	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_market_stand_persian_4	incidental	gupta_market_stand_persian_4	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_market_stand_persian_5	incidental	gupta_market_stand_persian_5	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_market_stand_persian_6	incidental	gupta_market_stand_persian_6	stone	50		building	300	placeholder.tga	true	0	true		false	false	1	false	true	none	
+gupta_tent_side_03	incidental	gupta_tent_side_03	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_side_06	incidental	gupta_tent_side_06	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_side_07	incidental	gupta_tent_side_07	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_01	incidental	gupta_tent_top_01	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_02	incidental	gupta_tent_top_02	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_03	incidental	gupta_tent_top_03	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_04	incidental	gupta_tent_top_04	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_05	incidental	gupta_tent_top_05	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_06	incidental	gupta_tent_top_06	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_tent_top_07	incidental	gupta_tent_top_07	stone	20		building	300		false	0	true		false	false	1	false	true	none	
+gupta_city_building_1	generic	gupta_city_building_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_2	generic	gupta_city_building_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_3	generic	gupta_city_building_3	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_4	generic	gupta_city_building_4	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_add_1	generic	gupta_city_building_add_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_add_2	generic	gupta_city_building_add_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_add_3	generic	gupta_city_building_add_3	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_building_stairs	generic	gupta_city_building_stairs	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_city_colonnade_left	generic	gupta_city_colonnade_left	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_colonnade_middle	generic	gupta_city_colonnade_middle	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_city_colonnade_right	generic	gupta_city_colonnade_right	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_civic_building_1	generic	gupta_civic_building_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_civic_building_2	generic	gupta_civic_building_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_civic_building_4	generic	gupta_civic_building_4	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_column_1	generic	gupta_column_1	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_fort_angled_joiner	fort_wall	gupta_fort_angled_joiner	stone	1562		fort_wall	1812		true	0	true	0.8	true	false	0.6	false	false	basic	
+gupta_fort_corner_display	ground_platform	gupta_fort_corner_display	stone	2250			300		true	0	true		false	false	1	true	false	basic	
+gupta_fort_external_angled_to_grid_joiner	fort_wall	gupta_fort_external_angled_to_grid_joiner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_external_corner	fort_wall	gupta_fort_external_corner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_external_grid_to_angled_joiner	fort_wall	gupta_fort_external_grid_to_angled_joiner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_gateway_e	gate	gupta_fort_gateway_e	stone	1562		gate	1812		true	0	true		false	false	5.5	false	false	basic	
+gupta_fort_internal_angled_to_grid_joiner	fort_wall	gupta_fort_internal_angled_to_grid_joiner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_internal_corner	fort_wall	gupta_fort_internal_corner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_internal_grid_to_angled_joiner	fort_wall	gupta_fort_internal_grid_to_angled_joiner	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_curve_20m_radius	fort_wall	gupta_fort_small_wall_curve_20m_radius	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	complex	
+gupta_fort_small_wall_curve_60m_radius	fort_wall	gupta_fort_small_wall_curve_60m_radius	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	complex	
+gupta_fort_small_wall_curved_bastion	unbreachable_fort_wall	gupta_fort_small_wall_curved_bastion	stone	1562		fort_wall	1812		true	0	true		false	false	0.6	false	false	basic	
+gupta_fort_small_wall_endcap_left	fort_wall	gupta_fort_small_wall_endcap_left	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_endcap_right	fort_wall	gupta_fort_small_wall_endcap_right	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_gateway_a	gate	gupta_fort_small_wall_gateway_a	stone	1562		gate	1812		true	0	true		false	false	5.5	false	false	basic	
+gupta_fort_small_wall_internal_curve_20m_radius	fort_wall	gupta_fort_small_wall_internal_curve_20m_radius	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_kink_left	fort_wall	gupta_fort_small_wall_kink_left	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_kink_right	fort_wall	gupta_fort_small_wall_kink_right	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_step_down_a	fort_wall	gupta_fort_small_wall_step_down_a	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_step_up_a	fort_wall	gupta_fort_small_wall_step_up_a	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_small_wall_straight	fort_wall	gupta_fort_small_wall_straight	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_straight	fort_wall	gupta_fort_straight	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_straight_display	ground_platform	gupta_fort_straight_display	stone	2250			300		true	0	true		false	false	1	true	false	basic	
+gupta_fort_straight_stepped_down_10m_square_bastion_a	unbreachable_fort_wall	gupta_fort_straight_stepped_down_10m_square_bastion_a	stone	1562		fort_wall	1812		true	0	true		false	false	0.6	false	false	basic	
+gupta_fort_straight_stepped_up_10m_square_bastion_a	unbreachable_fort_wall	gupta_fort_straight_stepped_up_10m_square_bastion_a	stone	1562		fort_wall	1812		true	0	true		false	false	0.6	false	false	basic	
+gupta_fort_straight_with_doors_a	fort_wall	gupta_fort_straight_with_doors_a	stone	1562		fort_wall	1812		true	0	true	0.8	false	false	0.6	false	false	basic	
+gupta_fort_straight_with_solid_squared_bastion	unbreachable_fort_wall	gupta_fort_straight_with_solid_squared_bastion	stone	1562		fort_wall	1812		true	0	true		false	false	0.6	false	false	basic	
+gupta_fort_tower_b_corner_with_extension	fort_tower	gupta_fort_tower_b_corner_with_extension	stone	1562	att_tower_stone	fort_tower	2415		true	0	true		false	false	0.55	false	false	basic	
+gupta_fort_tower_c_straight_with_extension	fort_tower	gupta_fort_tower_c_straight_with_extension	stone	1562	att_tower_stone	fort_tower	2415		true	0	true		false	false	0.55	false	false	basic	
+gupta_fort_tower_end_left	fort_tower	gupta_fort_tower_end_left	stone	1562	att_tower_stone	fort_tower	2415		true	0	true		false	false	0.55	false	false	basic	
+gupta_fort_tower_end_right	fort_tower	gupta_fort_tower_end_right	stone	1562	att_tower_stone	fort_tower	2415		true	0	true		false	false	0.55	false	false	basic	
+gupta_highfence	incidental	gupta_highfence	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_highfence_pillar	incidental	gupta_highfence_pillar	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_housing_block_1	generic	gupta_housing_block_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_housing_block_2	generic	gupta_housing_block_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_housing_block_3	generic	gupta_housing_block_3	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_housing_block_4	generic	gupta_housing_block_4	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_lowfence	incidental	gupta_lowfence	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_lowfence_pillar	incidental	gupta_lowfence_pillar	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_pergola	incidental	gupta_pergola	stone	500		building	300		true	0	true		false	false	1	false	true	none	
+gupta_pillar_wall_8m	generic	gupta_pillar_wall_8m	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_pillar_wall_corner	generic	gupta_pillar_wall_corner	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_pillar_wall_end	generic	gupta_pillar_wall_end	stone	60			300		true	0	true		false	false	1	false	false	none	
+gupta_prayertower	generic	gupta_prayertower	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_slum_1	generic	gupta_slum_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_slum_2	generic	gupta_slum_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_slum_3	generic	gupta_slum_3	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_statue_large	generic	gupta_statue_large	wood	20			300		true	0	true		false	false	1	false	false	basic	
+gupta_statue_medium	generic	gupta_statue_medium	wood	20			300		true	0	true		false	false	1	false	false	basic	
+gupta_statue_small	generic	gupta_statue_small	wood	20			300		true	0	true		false	false	1	false	false	basic	
+gupta_tower_of_silence	generic	gupta_tower_of_silence	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_townhouse_1	generic	gupta_townhouse_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_townhouse_2	generic	gupta_townhouse_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_townhouse_3	generic	gupta_townhouse_3	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_townhouse_4	generic	gupta_townhouse_4	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_townhouse_add_1	generic	gupta_townhouse_add_1	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_townhouse_add_2	generic	gupta_townhouse_add_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_wall_4m	generic	gupta_wall_4m	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_wall_8m	generic	gupta_wall_8m	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_wall_arched_door	generic	gupta_wall_arched_door	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_wall_corner	generic	gupta_wall_corner	stone	60			300		true	0	true		false	false	1	false	false	basic	
+gupta_windtower	generic	gupta_windtower	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_windtower_01	generic	gupta_windtower_01	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_windtower_02	generic	gupta_windtower_02	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_windtower_2	generic	gupta_windtower_2	stone	500		building	300		true	0	true		false	false	1	false	true	basic	
+gupta_sanctum_tower	fort_tower	gupta_sanctum_tower	stone	650	att_tower_stone	watchtower	2100		true	0	true		false	false	0.5	false	false	none	
+gupta_temple_sanctum	generic	gupta_temple_sanctum	stone	5000		building	5000		true	0	true		false	false	0	false	false	basic	

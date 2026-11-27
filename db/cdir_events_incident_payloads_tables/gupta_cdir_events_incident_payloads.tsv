@@ -1,0 +1,3 @@
+id	incident_key	payload_key	value
+#cdir_events_incident_payloads_tables;2;db/cdir_events_incident_payloads_tables/gupta_cdir_events_incident_payloads			
+90101	gupta_incident_western_expedition	TEXT_DISPLAY	LOOKUP[att_choice_issued_dummy]

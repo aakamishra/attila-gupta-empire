@@ -1,0 +1,8 @@
+agent_key	campaign_key	faction_key	key	subculture	for_army	for_navy
+#character_skill_node_sets_tables;1;db/character_skill_node_sets_tables/gupta_character_skill_node_sets						
+champion			att_agent_skills_champion_eastern_gupta	att_sub_cult_eastern_gupta	false	false
+dignitary			att_agent_skills_priest_eastern_gupta	att_sub_cult_eastern_gupta	false	false
+spy			att_agent_skills_spy_eastern_gupta	att_sub_cult_eastern_gupta	false	false
+			att_army_legacy_eastern_gupta	att_sub_cult_eastern_gupta	true	false
+general			att_general_skills_eastern_gupta	att_sub_cult_eastern_gupta	false	false
+			att_navy_legacy_eastern_gupta	att_sub_cult_eastern_gupta	false	true

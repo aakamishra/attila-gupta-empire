@@ -1,0 +1,46 @@
+key	text	tooltip
+#Loc;1;text/db/!gupta_phase3b_culture.loc		
+ministerial_positions_strings_on_screen_gupta_minister_string_maharajadhiraja	Maharajadhiraja	true
+ministerial_positions_strings_on_screen_gupta_minister_string_1_kumaramatya	Kumaramatya	true
+ministerial_positions_strings_on_screen_gupta_minister_string_2_bhandagaradhikrita	Bhandagaradhikrita	true
+ministerial_positions_strings_on_screen_gupta_minister_string_3_mahabaladhikrita	Mahabaladhikrita	true
+ministerial_positions_strings_on_screen_gupta_minister_string_4_mahashvapati	Mahashvapati	true
+ministerial_positions_strings_on_screen_gupta_minister_string_5_mahadandanayaka	Mahadandanayaka	true
+ministerial_positions_strings_on_screen_gupta_minister_string_6_mahasenapati	Mahasenapati	true
+agent_string_faction_overrides_name_override_90001	Acharya	true
+agent_string_faction_overrides_name_override_90002	Guptachara	true
+agent_string_faction_overrides_name_override_90003	Yoddha Champion	true
+effect_bundles_localised_title_gupta_bundle_india_trade_route	Gupta Heartland Maritime Trade (Harmosia)	true
+effect_bundles_localised_description_gupta_bundle_india_trade_route	Monsoon merchant fleets from Barygaza and Gujarat pour Indian spices, silk, gems, and indigo dyes through Harmosia's harbour into the Arabian Sea trade lanes. Keep Harmosia open and unblockaded - if an enemy fleet blockades or captures Harmosia, maritime trade income halts immediately!	true
+effect_bundles_localised_title_gupta_bundle_harmosia_entrepot	Barygaza Monsoon Imports	true
+effect_bundles_localised_description_gupta_bundle_harmosia_entrepot	Monsoon merchant dhows from Barygaza unload Gupta Heartland spices, silk, precious gems, and indigo dyes directly into Harmosia's harbour for maritime export across the Arabian Sea. If Harmosia is blockaded, besieged, or lost, these shipments halt immediately!	true
+effect_bundles_localised_title_gupta_bundle_edict_dharma_vijaya	Dharma-Vijaya	true
+effect_bundles_localised_description_gupta_bundle_edict_dharma_vijaya	Royal inscriptions, charitable donations, and Vedic recitations spread Sanatan Dharma and calm frontier unrest.	true
+effect_bundles_localised_title_gupta_bundle_edict_shreni_charter	Shreni Guild Charter	true
+effect_bundles_localised_description_gupta_bundle_edict_shreni_charter	Empowers Indian merchant shrenis to finance maritime shipping, markets, and civic building across the province.	true
+effect_bundles_localised_title_gupta_bundle_edict_chaturanga_muster	Chaturanga Muster	true
+effect_bundles_localised_description_gupta_bundle_edict_chaturanga_muster	Calls up the four-fold Chaturanga levy - infantry, archers, cavalry, and elephants - at reduced muster cost.	true
+effect_bundles_localised_title_gupta_bundle_edict_vidyapeetha	Vidyapeetha Patronage	true
+effect_bundles_localised_description_gupta_bundle_edict_vidyapeetha	Supports imperial astronomers, mathematicians, physicians, and stepwell engineers across the province.	true
+effect_bundles_localised_title_gupta_bundle_patron_vishnu	Vaishnava Shreni Patronage	true
+effect_bundles_localised_description_gupta_bundle_patron_vishnu	Royal patronage of Vishnu's temples strengthens maritime trade guilds and imperial customs revenue.	true
+effect_bundles_localised_title_gupta_bundle_patron_shiva	Shaiva Martial Orders	true
+effect_bundles_localised_description_gupta_bundle_patron_shiva	Warrior devotees blessed in Shiva's name march with iron discipline and lower campaign upkeep.	true
+effect_bundles_localised_title_gupta_bundle_patron_vihara	Vidyapeetha Scholarship	true
+effect_bundles_localised_description_gupta_bundle_patron_vihara	Endowments to Hindu Viharas accelerate imperial philosophy, astronomy, and civic order.	true
+provincial_initiative_records_localised_name_gupta_edict_dharma_vijaya	Dharma-Vijaya	true
+provincial_initiative_records_localised_name_gupta_edict_shreni_charter	Shreni Guild Charter	true
+provincial_initiative_records_localised_name_gupta_edict_chaturanga_muster	Chaturanga Muster	true
+provincial_initiative_records_localised_name_gupta_edict_vidyapeetha	Vidyapeetha Patronage	true
+incidents_localised_title_gupta_incident_western_expedition	Mahasenapati Amrakardava's Western Expedition	true
+incidents_localised_description_gupta_incident_western_expedition	Having crushed the Western Kshatrapas of Gujarat under Emperor Chandragupta II Vikramaditya, the victorious field general Mahasenapati Amrakardava and Minister Virasena have marched west to unify all of Makran under the Garuda banner. From Pura, overland caravans and monsoon fleets from Pataliputra and Barygaza sustain the expeditionary treasury, while friendly merchants in Aksum, Himyar, and Constantinople welcome Gupta trade. Yet Sassanid Persia broods to the west, and the White Huns raid the northern passes. Raise Hindu shrines, marshal the Chaturanga host, and carry the Golden Age of Dharma across the western seas!	true
+dilemmas_localised_title_gupta_dilemma_patronage_of_dharma	Royal Patronage of Sanatan Dharma	true
+dilemmas_localised_description_gupta_dilemma_patronage_of_dharma	With all of Makran secured for the Gupta Empire, emissaries from three great pillars of Indian society await Mahasenapati Amrakardava's endowment in Pura. Vaishnava merchant shrenis seek charters for Arabian Sea trade, Shaiva martial ascetics offer to temper our frontline legions, and learned acharyas petition to establish a grand Hindu Vihara. Whom shall the Western Expedition favour first?	true
+cdir_events_dilemma_choice_details_localised_choice_label_gupta_dilemma_patronage_of_dharmaFIRST	Patronize Vaishnava Shrenis	true
+cdir_events_dilemma_choice_details_localised_choice_title_gupta_dilemma_patronage_of_dharmaFIRST	Vaishnava Maritime Guilds (+15% Commerce, +10% Trade Tariffs for 10 turns)	true
+cdir_events_dilemma_choice_details_localised_choice_label_gupta_dilemma_patronage_of_dharmaSECOND	Sponsor Shaiva Martial Orders	true
+cdir_events_dilemma_choice_details_localised_choice_title_gupta_dilemma_patronage_of_dharmaSECOND	Shaiva Warrior Discipline (+10 Morale, -10% Recruitment Cost for 10 turns)	true
+cdir_events_dilemma_choice_details_localised_choice_label_gupta_dilemma_patronage_of_dharmaTHIRD	Endow the Hindu Viharas	true
+cdir_events_dilemma_choice_details_localised_choice_title_gupta_dilemma_patronage_of_dharmaTHIRD	Vidyapeetha Scholars (+15% Civil Research, +3 Public Order for 10 turns)	true
+start_pos_factions_description_2120156311	In 395 AD, during the western campaigns of Emperor Chandragupta II Vikramaditya, Mahasenapati Amrakardava and Minister Virasena hold Makran under the Garuda banner as a frontier expeditionary command. Sustained by monsoon maritime commerce from Barygaza through Harmosia's harbour, the Gupta force fields bamboo longbowmen, armoured war elephants, and an Arabian Sea fleet, confronting Sassanid Persia and the Kidarite White Huns while maintaining trade agreements with Aksum, Himyar, and Constantinople.	true
+start_pos_factions_long_description_2120156311	In 395 AD, while the Roman Empire fractures and nomadic hordes sweep across Eurasia, the Gupta Empire stands at the height of India's Classical Golden Age. From Pataliputra, Maharajadhiraja Chandragupta II Vikramaditya presides over an era of flourishing Sanskrit literature, astronomy, mathematics, metallurgy, and Indian Ocean commerce.\n\nFollowing the decisive campaign against the Western Kshatrapas of Gujarat and Saurashtra, Chandragupta II has appointed his storied field general Mahasenapati Amrakardava - celebrated in inscription as victor of many battles - alongside Minister of War Virasena to lead a bold western expedition across Makran from Harmosia to Pura. Freed from Sassanid hegemony and sustained by an imperial trade corridor back to India, Gupta merchants already sail alongside Aksumite, Himyarite, and Eastern Roman ships across the Arabian Sea.\n\nYet danger looms on every frontier. To the north, the Kidarite White Huns threaten the mountain passes; to the west, the Sassanid King of Kings watches Makran with jealous eyes. Command the four-fold Chaturanga army - Dhanurdhara bamboo longbowmen, Royal Khadgadhara, Ashvarohi heavy cavalry, and armoured Indian war elephants - and carry the Golden Age of Sanatan Dharma across the West!	true

@@ -1,0 +1,47 @@
+attitude_base	campaign	negative_attitude_multiplier	positive_attitude_multiplier	source	target
+#campaign_religious_relations_tables;0;db/campaign_religious_relations_tables/gupta_campaign_religious_relations					
+-10		1	1	att_rel_chr_arian	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_chr_arian	att_rel_hinduism
+-10		1	1	att_rel_chr_catholic	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_chr_catholic	att_rel_hinduism
+-10		1	1	att_rel_chr_orthodox	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_chr_orthodox	att_rel_hinduism
+-30		1.2	0.8	att_rel_church_east	att_rel_hinduism
+-10		1	1	att_rel_east_manichaeism	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_east_manichaeism	att_rel_hinduism
+-10		1	1	att_rel_hinduism	att_rel_chr_arian
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_chr_arian
+-10		1	1	att_rel_hinduism	att_rel_chr_catholic
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_chr_catholic
+-10		1	1	att_rel_hinduism	att_rel_chr_orthodox
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_chr_orthodox
+-30		1.2	0.8	att_rel_hinduism	att_rel_church_east
+-10		1	1	att_rel_hinduism	att_rel_east_manichaeism
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_east_manichaeism
+10		1	1	att_rel_hinduism	att_rel_hinduism
+-5		1	1	att_rel_hinduism	att_rel_east_zoroastrian
+-5		1	1	att_rel_east_zoroastrian	att_rel_hinduism
+10	bel_attila	1	1	att_rel_hinduism	att_rel_hinduism
+-5	bel_attila	1	1	att_rel_hinduism	att_rel_east_zoroastrian
+-5	bel_attila	1	1	att_rel_east_zoroastrian	att_rel_hinduism
+-10		1	1	att_rel_hinduism	att_rel_other
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_other
+-10		1	1	att_rel_hinduism	att_rel_pag_celtic
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_pag_celtic
+-10		1	1	att_rel_hinduism	att_rel_pag_germanic
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_pag_germanic
+-10		1	1	att_rel_hinduism	att_rel_pag_roman
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_pag_roman
+-10		1	1	att_rel_hinduism	att_rel_pag_slavic
+-10		1	1	att_rel_hinduism	att_rel_pag_tengri
+-40	bel_attila	1	1	att_rel_hinduism	att_rel_pag_tengri
+-10		1	1	att_rel_other	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_other	att_rel_hinduism
+-10		1	1	att_rel_pag_celtic	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_pag_celtic	att_rel_hinduism
+-10		1	1	att_rel_pag_germanic	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_pag_germanic	att_rel_hinduism
+-10		1	1	att_rel_pag_roman	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_pag_roman	att_rel_hinduism
+-10		1	1	att_rel_pag_tengri	att_rel_hinduism
+-40	bel_attila	1	1	att_rel_pag_tengri	att_rel_hinduism

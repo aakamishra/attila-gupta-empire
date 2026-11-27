@@ -1,0 +1,4 @@
+key	playable	ui_icon	effect_bundle	initial_power
+#political_parties_tables;3;db/political_parties_tables/gupta_political_parties				
+gupta_politics_imperial_house	true	x	gupta_faction_trait_golden_age	57
+gupta_politics_samantas	false	x	att_bundle_dummy	43

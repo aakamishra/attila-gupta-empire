@@ -1,0 +1,10 @@
+effect_bundle	max_tier	min_tier	technology_node_set
+#technology_category_modules_tables;0;db/technology_category_modules_tables/gupta_technology_category_modules			
+att_bundle_tech_sassanid_civil_1	3	1	gupta_tech_civil
+att_bundle_tech_sassanid_civil_2	6	4	gupta_tech_civil
+att_bundle_tech_sassanid_civil_3	9	7	gupta_tech_civil
+att_bundle_tech_sassanid_civil_4	12	10	gupta_tech_civil
+att_bundle_tech_sassanid_military_1	3	1	gupta_tech_military
+att_bundle_tech_sassanid_military_2	6	4	gupta_tech_military
+att_bundle_tech_sassanid_military_3	9	7	gupta_tech_military
+att_bundle_tech_sassanid_military_4	12	10	gupta_tech_military

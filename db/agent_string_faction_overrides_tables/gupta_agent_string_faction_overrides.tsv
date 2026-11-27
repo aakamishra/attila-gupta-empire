@@ -1,0 +1,5 @@
+agent	faction	gender	icon_path	id	religion
+#agent_string_faction_overrides_tables;2;db/agent_string_faction_overrides_tables/gupta_agent_string_faction_overrides					
+dignitary	att_fact_makran	b		90001	
+spy	att_fact_makran	b		90002	
+champion	att_fact_makran	b		90003	

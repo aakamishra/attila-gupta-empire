@@ -1,0 +1,4 @@
+armour_penetrating	armour_piercing	bonus_v_cavalry	bonus_v_elephants	bonus_v_infantry	key	damage	ap_damage	first_strike	shield_piercing	weapon_length	melee_weapon_type	audio_material	building_damage
+#melee_weapons_tables;7;db/melee_weapons_tables/gupta_melee_weapons													
+false	false	0	0	18	gupta_urumi	32	10	0	false	1	sword	sword	0.066
+false	false	0	0	8	gupta_katar	16	26	0	false	1	sword	sword	0.066

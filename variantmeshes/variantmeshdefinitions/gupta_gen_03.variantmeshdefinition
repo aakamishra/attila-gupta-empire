@@ -1,0 +1,60 @@
+<VARIANT_MESH>
+	<SLOT name="base" >
+		<VARIANT_MESH>
+			<SLOT name="skin" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/skin/att_cine_eastern_02_skin02_cut_2.rigid_model_v2" />
+			</SLOT>
+			<SLOT name="hair" />
+			<SLOT name="props" />
+			<SLOT name="accessories" />
+			<SLOT name="helmets" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/helmets/nubian_headdress_02.rigid_model_v2" decal_diffuse="VariantMeshes/_VariantModels/man/patterns/blank/decal_diffuse" decal_normal="VariantMeshes/_VariantModels/man/patterns/blank/decal_normal" imposter_model="VariantMeshes/_VariantModels/man/helmets/nubian_headdress_02.rigid_model_v2" >
+					<TINT red="0.98" green="0.97" blue="0.94" random_range="0.03" />
+				</VARIANT_MESH>
+			</SLOT>
+			<SLOT name="clothing" >
+				<VARIANT_MESH>
+					<SLOT name="tunics" >
+						<VARIANT_MESH model="VariantMeshes/_VariantModels/man/tunics/eastern_noble_tunic_01_cut01.rigid_model_v2" mask0="1" mask1="0" >
+							<SLOT name="armour" >
+								<VARIANT_MESH model="VariantMeshes/_VariantModels/man/armour/att_es_himyar_leaf_scale_armour.rigid_model_v2" />
+							</SLOT>
+							<SLOT name="belts" >
+								<VARIANT_MESH model="VariantMeshes/_VariantModels/man/accessories/att_es_sash.rigid_model_v2" />
+							</SLOT>
+							<SLOT name="trousers" >
+								<VARIANT_MESH>
+									<SLOT name="trousers" >
+										<VARIANT_MESH model="VariantMeshes/_VariantModels/man/trousers/eastern_noble_trousers_01_cut.rigid_model_v2" mask1="2" mask2="1" />
+									</SLOT>
+								</VARIANT_MESH>
+							</SLOT>
+						</VARIANT_MESH>
+					</SLOT>
+				</VARIANT_MESH>
+			</SLOT>
+			<SLOT name="cloaks" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/tunics/att_es_pleated_sash_pattern_02.rigid_model_v2" decal_diffuse="VariantMeshes/_VariantModels/man/patterns/blank/decal_diffuse" decal_normal="VariantMeshes/_VariantModels/man/patterns/blank/decal_normal" imposter_model="VariantMeshes/_VariantModels/man/tunics/att_es_pleated_sash_pattern_02.rigid_model_v2" mask0="1" mask1="2" mask2="0" />
+			</SLOT>
+			<SLOT name="vambraces" />
+			<SLOT name="greaves" />
+			<SLOT name="shield" attach_point="weapon_03" >
+				<VARIANT_MESH>
+					<SLOT name="shields" >
+						<VARIANT_MESH_REFERENCE definition="VariantMeshes/_VariantModels/man/shield/att_leather_ornate_shield.VariantMeshDefinition" />
+					</SLOT>
+					<SLOT name="boss" >
+						<VARIANT_MESH_REFERENCE definition="VariantMeshes/_VariantModels/man/bosses/att_medium_curved_eastern.VariantMeshDefinition" />
+					</SLOT>
+				</VARIANT_MESH>
+			</SLOT>
+			<SLOT name="boss" attach_point="weapon_03" />
+			<SLOT name="weapon_1" attach_point="weapon_01" />
+			<SLOT name="weapon_2" attach_point="weapon_02" >
+				<VARIANT_MESH_REFERENCE definition="VariantMeshes/_VariantModels/man/weapons/att_sword_khanda.VariantMeshDefinition" />
+			</SLOT>
+			<SLOT name="weapon_3" attach_point="weapon_04" />
+			<SLOT name="weapon_4" attach_point="weapon_05" />
+		</VARIANT_MESH>
+	</SLOT>
+</VARIANT_MESH>

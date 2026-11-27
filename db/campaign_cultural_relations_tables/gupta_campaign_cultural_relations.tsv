@@ -1,0 +1,42 @@
+attitude_base	campaign	negative_attitude_multiplier	positive_attitude_multiplier	source	target
+#campaign_cultural_relations_tables;0;db/campaign_cultural_relations_tables/gupta_campaign_cultural_relations					
+-10		1	1	att_sub_cult_barbarian_celtic	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_barbarian_celtic	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_barbarian_germanic_east	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_barbarian_germanic_east	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_barbarian_germanic_north	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_barbarian_germanic_north	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_barbarian_germanic_west	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_barbarian_germanic_west	att_sub_cult_eastern_gupta
+5		1	1	att_sub_cult_eastern_caucasian	att_sub_cult_eastern_gupta
+5		1	1	att_sub_cult_eastern_desert	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_celtic
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_celtic
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_east
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_east
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_north
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_north
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_west
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_barbarian_germanic_west
+5		1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_caucasian
+5		1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_desert
+15		1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_gupta
+15		1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_sassanid
+15		1	1	att_sub_cult_eastern_sassanid	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_eastern_sassanid
+0	cha_attila	1	1	att_sub_cult_eastern_sassanid	att_sub_cult_eastern_gupta
+-20		1	1	att_sub_cult_eastern_gupta	att_sub_cult_nomadic_hunnic
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_nomadic_sarmatian
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_roman_east
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_roman_east
+-10		1	1	att_sub_cult_eastern_gupta	att_sub_cult_roman_west
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	att_sub_cult_roman_west
+0	cha_attila	1	1	att_sub_cult_eastern_gupta	bel_sub_cult_roman
+-20		1	1	att_sub_cult_nomadic_hunnic	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_nomadic_sarmatian	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_roman_east	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_roman_east	att_sub_cult_eastern_gupta
+-10		1	1	att_sub_cult_roman_west	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	att_sub_cult_roman_west	att_sub_cult_eastern_gupta
+0	cha_attila	1	1	bel_sub_cult_roman	att_sub_cult_eastern_gupta

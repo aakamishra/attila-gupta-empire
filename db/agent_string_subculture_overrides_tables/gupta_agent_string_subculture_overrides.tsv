@@ -1,0 +1,3 @@
+agent	gender	subculture	icon_path	id	religion
+#agent_string_subculture_overrides_tables;2;db/agent_string_subculture_overrides_tables/gupta_agent_string_subculture_overrides					
+general	f	att_sub_cult_eastern_gupta		90046	

@@ -1,0 +1,3 @@
+key	precursor	default_projectile	can_fire_at_buildings
+#missile_weapons_tables;6;db/missile_weapons_tables/gupta_missile_weapons			
+gupta_bamboo_longbow	false	gupta_bamboo_arrow_normal	false

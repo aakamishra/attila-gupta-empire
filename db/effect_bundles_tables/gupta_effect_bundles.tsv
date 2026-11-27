@@ -1,0 +1,5 @@
+key	localised_description	localised_title	ui_icon	bundle_target
+#effect_bundles_tables;1;db/effect_bundles_tables/gupta_effect_bundles				
+att_bundle_rel_hinduism	The Gupta Empire's patronage of trade, learning, and Sanatan Dharma ushers in a Golden Age of prosperity.	Hinduism - Golden Age of Dharma	religion_hinduism_positive.png	faction
+gupta_bundle_golden_age	Gupta administrators, merchants, and scholars bring the Golden Age of Dharma and Hindu devotion to Pura.	Mahasenapati Amrakardava's Western Expedition	trait_gupta.png	faction
+gupta_faction_trait_golden_age	Heirs of Samudragupta and Chandragupta Vikramaditya, patrons of commerce, temples, and the four-fold Chaturanga army.	Imperial House of Gupta	trait_gupta.png	faction

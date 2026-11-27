@@ -1,0 +1,36 @@
+<VARIANT_MESH>
+	<SLOT name="base" >
+		<VARIANT_MESH>
+			<SLOT name="skin" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/skin/att_cine_eastern_06_skin02_cut_2.rigid_model_v2" />
+			</SLOT>
+			<SLOT name="hair" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/hair_beards/beards/att_celts_moustache_1.rigid_model_v2" imposter_model="VariantMeshes/_VariantModels/man/hair_beards/beards/att_celts_moustache_1.rigid_model_v2" >
+					<TINT red="0.06" green="0.05" blue="0.04" random_range="0.02" />
+				</VARIANT_MESH>
+			</SLOT>
+			<SLOT name="props" >
+				<VARIANT_MESH_REFERENCE definition="VariantMeshes/_VariantModels/man/leg/att_eastern_arab_shoes.VariantMeshDefinition" />
+			</SLOT>
+			<SLOT name="accessories" />
+			<SLOT name="helmets" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/helmets/nubian_headdress_01.rigid_model_v2" decal_diffuse="VariantMeshes/_VariantModels/man/patterns/blank/decal_diffuse" decal_normal="VariantMeshes/_VariantModels/man/patterns/blank/decal_normal" imposter_model="VariantMeshes/_VariantModels/man/helmets/nubian_headdress_01.rigid_model_v2" >
+					<TINT red="0.96" green="0.94" blue="0.88" random_range="0.03" />
+				</VARIANT_MESH>
+			</SLOT>
+			<SLOT name="clothing" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/tunics/att_es_ceremonial_robe.rigid_model_v2" imposter_model="VariantMeshes/_VariantModels/man/tunics/att_es_ceremonial_robe.rigid_model_v2" mask0="1" mask1="2" mask2="0" />
+			</SLOT>
+			<SLOT name="cloaks" >
+				<VARIANT_MESH model="VariantMeshes/_VariantModels/man/tunics/att_es_pleated_sash_pattern_02.rigid_model_v2" decal_diffuse="VariantMeshes/_VariantModels/man/patterns/blank/decal_diffuse" decal_normal="VariantMeshes/_VariantModels/man/patterns/blank/decal_normal" imposter_model="VariantMeshes/_VariantModels/man/tunics/att_es_pleated_sash_pattern_02.rigid_model_v2" mask0="1" mask1="2" mask2="0" />
+			</SLOT>
+			<SLOT name="vambraces" />
+			<SLOT name="greaves" />
+			<SLOT name="shield" />
+			<SLOT name="weapon_1" />
+			<SLOT name="weapon_2" />
+			<SLOT name="weapon_3" />
+			<SLOT name="weapon_4" />
+		</VARIANT_MESH>
+	</SLOT>
+</VARIANT_MESH>

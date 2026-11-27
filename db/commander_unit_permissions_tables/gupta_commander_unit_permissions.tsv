@@ -1,0 +1,8 @@
+culture_key	faction_key	subculture_key	unit_key
+#commander_unit_permissions_tables;0;db/commander_unit_permissions_tables/gupta_commander_unit_permissions			
+	att_fact_makran		gupta_ashvarohi
+	att_fact_makran		gupta_royal_khadgadhara
+	att_fact_makran		gupta_indian_war_elephants
+	att_fact_makran		gupta_shp_coastal_dhow
+	att_fact_makran		gupta_shp_gujarat_boarders
+	att_fact_makran		gupta_shp_royal_mandira
