@@ -96,6 +96,8 @@ Ministerial positions reflect administrative titles attested across Gupta inscri
 
 Where *Total War: Attila*'s engine architecture imposes hard limits, the design makes three explicit compromises. First, because the vanilla campaign map ends at Gedrosia, Makran serves as a western expeditionary theatre rather than the Gangetic heartland; the unplayable eastern parchment margin is annotated as the *Gupta Heartland* and *Barygaza* to clarify the geographic link. Second, because Attila's siege pathfinding, ladder placement, and siege-tower docking rely on precompiled navmesh footprints in `tile_map.tiles`, the twelve Gupta battle tiles preserve navigable base wall layouts while replacing architecture, red-sandstone textures, central *Nagara Shikhara* temple sanctums, statuary, and tactical radar maps natively within `att_sub_cult_eastern_gupta`. Third, unit and character voiceovers inherit Attila's Eastern voice pool (`att_sub_cult_eastern_desert`), as proprietary Wwise soundbank compilation prevents replacing Sanskrit battle dialogue without corrupting vanilla audio archives.
 
+**Methodological note:** This modification represents fourth-century Gupta military, architectural, and commercial institutions strictly for historical strategy gameplay; depiction of late antique empires does not endorse the social hierarchies or inequalities of the period.
+
 ---
 
 ## VII. Select Bibliography

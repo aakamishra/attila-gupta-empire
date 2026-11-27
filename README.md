@@ -137,6 +137,10 @@ Building from source requires a local Windows installation of *Total War: Attila
 
 ---
 
-## Licensing and Contributions
+## Licensing, Methodological Note, and Contributions
 
-*Total War: Attila* and its base assets remain the property of Creative Assembly and SEGA. This repository contains original mod tables, scripts, documentation, and custom artwork without redistributing vanilla archives. Bug reports, historical corrections, and localization contributions may be submitted via GitHub Issues or Pull Requests.
+*Total War: Attila* and its base assets remain the property of Creative Assembly and SEGA. This repository contains original mod tables, scripts, documentation, and custom artwork without redistributing vanilla archives.
+
+**Methodological note:** This modification represents fourth-century Gupta military, architectural, and commercial institutions strictly for historical strategy gameplay; depiction of late antique empires does not endorse the social hierarchies or inequalities of the period.
+
+Bug reports, historical corrections, and localization contributions may be submitted via GitHub Issues or Pull Requests.
