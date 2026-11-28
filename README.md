@@ -137,6 +137,15 @@ Building from source requires a local Windows installation of *Total War: Attila
 
 ---
 
+## Media
+
+- **Steam Workshop:** [Gupta Empire (395 CE): Western Frontier Expedition](https://steamcommunity.com/sharedfiles/filedetails/?id=3846996036)
+- **TWCenter:** [Release Thread: Gupta Empire (395 CE): Western Frontier Expedition](https://www.twcenter.net/threads/release-gupta-empire-395-ce-western-frontier-expedition.824978/)
+- **r/historicaltotalwar:** [Gupta Empire (395 CE) for Total War: Attila](https://www.reddit.com/r/historicaltotalwar/comments/1y77s43/gupta_empire_395_ce_for_total_war_attila/)
+- **r/IndianHistory:** [Modeling the 395 CE Gupta Empire in Total War: Attila](https://www.reddit.com/r/IndianHistory/comments/1y78hbl/modeling_the_395_ce_gupta_empire_in_total_war/)
+
+---
+
 ## Licensing, Methodological Note, and Contributions
 
 *Total War: Attila* and its base assets remain the property of Creative Assembly and SEGA. This repository contains original mod tables, scripts, documentation, and custom artwork without redistributing vanilla archives.
